@@ -1,0 +1,103 @@
+[INFO] Generating token using password grant...
+[object Object]
+[INFO] Token generated successfully.
+Processed to Bank payload: {
+  "Response": {
+    "ISInfo": {
+      "serviceId": "FACS-SALARYDAY-TRANSACTION-01",
+      "responseId": "c3f5a02b-58d6-47fa-a07f-955ea93926df",
+      "isCorrelationId": "b5c04e21-f241-42ba-872c-16f68000adf4",
+      "senderMessageId": "132da2e0-cab3-44ce-863d-e3fd9ea9e362"
+    },
+    "responseDetail": {
+      "transactions": [
+        {
+          "transactionId": "aff4f91d-f170-4345-b364-34e61fb2a2da",
+          "actionDate": "2026-02-09",
+          "effectiveDate": "2026-02-09",
+          "nativeTransactionId": "P926 -EF-000000485-00000100",
+          "serviceType": "EFTPAYMENT",
+          "transactionError": {
+            "errorCode": "",
+            "errorDescription": ""
+          },
+          "transactionAmount": "100",
+          "transactionResponse": {
+            "responseType": "PROCESSED",
+            "responseDescription": "Processed to bank"
+          }
+        }
+      ]
+    },
+    "responseHeader": {
+      "totalCount": 1,
+      "responseCode": "PROCESSED",
+      "responseType": "RESPONSE",
+      "clientProfile": "FACHYTQ1",
+      "responseTimestamp": "2026-02-09 07:48:43.746",
+      "nativeMsgId": "11049bd1-5fea-4bb2-b97e-0afa064ac82a",
+      "clientIntegrationId": "HYT0002"
+    }
+  }
+}
+Sending processed to bank Body: {
+  "Response": {
+    "ISInfo": {
+      "serviceId": "FACS-SALARYDAY-TRANSACTION-01",
+      "responseId": "c3f5a02b-58d6-47fa-a07f-955ea93926df",
+      "isCorrelationId": "b5c04e21-f241-42ba-872c-16f68000adf4",
+      "senderMessageId": "132da2e0-cab3-44ce-863d-e3fd9ea9e362"
+    },
+    "responseDetail": {
+      "transactions": [
+        {
+          "transactionId": "aff4f91d-f170-4345-b364-34e61fb2a2da",
+          "actionDate": "2026-02-09",
+          "effectiveDate": "2026-02-09",
+          "nativeTransactionId": "P926 -EF-000000485-00000100",
+          "serviceType": "EFTPAYMENT",
+          "transactionError": {
+            "errorCode": "",
+            "errorDescription": ""
+          },
+          "transactionAmount": "100",
+          "transactionResponse": {
+            "responseType": "PROCESSED",
+            "responseDescription": "Processed to bank"
+          }
+        }
+      ]
+    },
+    "responseHeader": {
+      "totalCount": 1,
+      "responseCode": "PROCESSED",
+      "responseType": "RESPONSE",
+      "clientProfile": "FACHYTQ1",
+      "responseTimestamp": "2026-02-09 07:48:43.746",
+      "nativeMsgId": "11049bd1-5fea-4bb2-b97e-0afa064ac82a",
+      "clientIntegrationId": "HYT0002"
+    }
+  }
+}
+Processed to Bank URL: http://10.10.21.65:9183/workflow-worker-eft-payments-salaryday/api/v1/callback
+Processed to Bank status: 200
+Processed to Bank response body: {
+  "versionNumber": 1,
+  "traceId": "7a870d5f-08dd-4a92-b3fc-aec2798ef327",
+  "correlationId": "f7ded716-1b11-4797-b17c-8b43156cf102",
+  "result": {
+    "success": true,
+    "origin": "WORKER_SERVICE"
+  },
+  "profile": {
+    "zone": "SAT",
+    "lang": "ENG",
+    "country": "USA",
+    "offset": "+02:00",
+    "requestDate": "2026-02-09 07:48:39.302",
+    "responseDate": "2026-02-09 07:48:39.555",
+    "hostDateUtc": "2026-02-09 05:48:39.302",
+    "hostDate": "2026-02-09 07:48:39.302",
+    "durationInMillis": 252
+  }
+}

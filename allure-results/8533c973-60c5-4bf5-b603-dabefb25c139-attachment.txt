@@ -1,0 +1,74 @@
+[INFO] Generating token using password grant...
+[object Object]
+[INFO] Token generated successfully.
+2026-02-06T10:25:42
+2026-02-06T10:25:42
+{
+  "workflowID": "c5d1f3b5-508e-4f47-9997-a4912d486466",
+  "clientCorrelationID": "1957d23d-e16c-4f4e-8af7-872c658eac15",
+  "requestDate": "2026-02-06T10:25:42",
+  "totalCount": 1,
+  "transactions": [
+    {
+      "transactionID": "cd42ad14-405f-4680-a977-3c596cdedcb4",
+      "transactionAmount": 300,
+      "actionDate": "2026-02-06",
+      "subjectReference": "SREF000-23042025",
+      "clientReference": "CREF000-23042025",
+      "mandateReference": "00032024091612QRZ2ZDWW",
+      "contractReference": "Thato Auto",
+      "trackingDays": 10,
+      "collectionReoccurance": "OOFF",
+      "subjectDetails": {
+        "accountNumber": "62006677069",
+        "accountType": "02",
+        "branchCode": "250655",
+        "country": "ZAF",
+        "idType": "EntityRegistrationNumber",
+        "idValue": "1951/000009/07",
+        "initials": "SK",
+        "firstName": "john",
+        "lastName": "doe",
+        "phoneNumber": "+27721234567",
+        "emailAddress": "Hyphen@RMB.com",
+        "profileReference": "Thatos"
+      }
+    }
+  ]
+}
+API Validation Response Status: 200
+API Validation Response Body: {
+  "success": true,
+  "message": [
+    "Total transactions posted: 1",
+    "Total valid transactions saved: 1",
+    "Total invalid transactions: 0"
+  ],
+  "clientCorrelationID": "1957d23d-e16c-4f4e-8af7-872c658eac15",
+  "hyphenCorrelationID": "491575ad-3d59-4c4a-b408-f0e015945287"
+}
+CorrelationID from validation response : 1957d23d-e16c-4f4e-8af7-872c658eac15
+DB Result validation (attempt 1): []
+Waiting for DB record... (1/12)
+DB Result validation (attempt 2): []
+Waiting for DB record... (2/12)
+DB Result validation (attempt 3): []
+Waiting for DB record... (3/12)
+DB Result validation (attempt 4): []
+Waiting for DB record... (4/12)
+DB Result validation (attempt 5): []
+Waiting for DB record... (5/12)
+DB Result validation (attempt 6): []
+Waiting for DB record... (6/12)
+DB Result validation (attempt 7): []
+Waiting for DB record... (7/12)
+DB Result validation (attempt 8): []
+Waiting for DB record... (8/12)
+DB Result validation (attempt 9): []
+Waiting for DB record... (9/12)
+DB Result validation (attempt 10): []
+Waiting for DB record... (10/12)
+DB Result validation (attempt 11): []
+Waiting for DB record... (11/12)
+DB Result validation (attempt 12): []
+Waiting for DB record... (12/12)

@@ -1,0 +1,60 @@
+[INFO] Generating token using password grant...
+[object Object]
+[INFO] Token generated successfully.
+2026-02-10T12:37:04
+2026-02-10T12:37:04
+{
+  "workflowID": "c5d1f3b5-508e-4f47-9997-a4912d486466",
+  "clientCorrelationID": "5f6e80fb-8dbd-45fe-a202-220d9f65eaca",
+  "requestDate": "2026-02-10T12:37:04",
+  "totalCount": 1,
+  "transactions": [
+    {
+      "transactionID": "c9f39c03-3492-4195-9ceb-24c7d727481b",
+      "transactionAmount": 300,
+      "actionDate": "2026-02-10",
+      "subjectReference": "SREF000-23042025",
+      "clientReference": "CREF000-23042025",
+      "mandateReference": "00032024091612QRZ2ZDWW",
+      "contractReference": "Thato Auto",
+      "trackingDays": 10,
+      "collectionReoccurance": "OOFF",
+      "subjectDetails": {
+        "accountNumber": "62006677069",
+        "accountType": "02",
+        "branchCode": "250655",
+        "country": "ZAF",
+        "idType": "EntityRegistrationNumber",
+        "idValue": "1951/000009/07",
+        "initials": "SK",
+        "firstName": "john",
+        "lastName": "doe",
+        "phoneNumber": "+27721234567",
+        "emailAddress": "Hyphen@RMB.com",
+        "profileReference": "Thatos"
+      }
+    }
+  ]
+}
+API Validation Response Status: 200
+API Validation Response Body: {
+  "success": true,
+  "message": [
+    "Total transactions posted: 1",
+    "Total valid transactions saved: 1",
+    "Total invalid transactions: 0"
+  ],
+  "clientCorrelationID": "5f6e80fb-8dbd-45fe-a202-220d9f65eaca",
+  "hyphenCorrelationID": "d9b88582-0c96-49bf-8227-b65a79fd4cf9"
+}
+CorrelationID from validation response : 5f6e80fb-8dbd-45fe-a202-220d9f65eaca
+DB Result validation (attempt 1): []
+DB Result validation (attempt 2): []
+DB Result validation (attempt 3): []
+DB Result validation (attempt 4): []
+DB Result validation (attempt 5): []
+DB Result validation (attempt 6): []
+DB Result validation (attempt 7): []
+DB Result validation (attempt 8): []
+DB Result validation (attempt 9): []
+DB Result validation (attempt 10): []

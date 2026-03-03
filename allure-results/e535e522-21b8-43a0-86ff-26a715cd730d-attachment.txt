@@ -1,0 +1,44 @@
+[INFO] Generating token using password grant...
+[object Object]
+[INFO] Token generated successfully.
+Step 2 using values from Step 1: {
+  transactionId: 'de7bc20e-8834-475d-b7ab-a537fb9f278d',
+  senderMessageId: 'b873e3d1-41c0-47da-8d36-ca42d229198a',
+  correlationId: 'c6626ad7-6538-49c2-9792-4c7975d94406'
+}
+DB Poll (attempt 1): [
+  {
+    "workflow_execution_id": "fe017c7f-2d38-4364-bd33-ca6fc0748aec",
+    "transaction_id": "240466ee-faf7-453e-9263-36395f4b8514",
+    "client_transaction_id": "5363fb5a-ed3a-409e-ad9c-b667f75727f6",
+    "transaction_item_id": "9b52bfe8-6e51-44e7-87c5-18871d11e03f",
+    "child_workflow_execution_id": "e45b134a-e507-3b74-8015-70fa32dc125d",
+    "trxBatchStatus": "In Progress",
+    "trxStatus": "In progress",
+    "trxItemDetailStatus": "In progress",
+    "service_name": "SALARY_EFT_PAYMENTS",
+    "transaction_item_detail_id": "ac5eab3d-c0f6-450a-bc81-41266c9a9058",
+    "transaction_item_detail_run_status_name": "In progress",
+    "response_manager_code": null,
+    "response_manager_exception_type": null,
+    "response_manager_message": null,
+    "response_data": null,
+    "response_reference": "8dd0fb8d-aa1c-4b70-a636-5c7880e6d5df",
+    "sagrequestpayload": "{\n  \"transactionId\": \"de7bc20e-8834-475d-b7ab-a537fb9f278d\",\n  \"beneficiaryAccountNumber\": \"62006677069\",\n  \"branchCode\": \"250655\",\n  \"accountType\": \"2\",\n  \"serviceType\": \"EFTPAYMENT\",\n  \"transactionType\": \"P926\",\n  \"documentType\": \"EF\",\n  \"customerName\": \"john doe\",\n  \"napsBeneficiaryCode\": \"\",\n  \"globalRecipient\": \"\",\n  \"transactionAmount\": \"300\",\n  \"actionDate\": \"2026-02-09\",\n  \"reference1\": \"SREF000-23042025\",\n  \"reference2\": \"CREF000-23042025\",\n  \"reference3\": \"\",\n  \"bicCode\": \"\",\n  \"processingOption1\": \"I\",\n  \"processingOption2\": \"S\",\n  \"mandateReference\": \"\",\n  \"collectionReoccurence\": \"OOFF\",\n  \"contractReference\": \"Thato Auto\",\n  \"emailAddress\": \"Hyphen@RMB.com\",\n  \"cellphoneNumber\": \"+27721234567\"\n}",
+    "senderID": "b873e3d1-41c0-47da-8d36-ca42d229198a",
+    "transactionIDSAGReqPayload": "de7bc20e-8834-475d-b7ab-a537fb9f278d",
+    "response_payload_data": "{\n  \"response\": {\n    \"isInfo\": {\n      \"senderMessageId\": \"593329e7-3169-4f46-9a69-262b64f24da9\",\n      \"serviceId\": \"FACS-SALARYDAY-TRANSACTION-01\",\n      \"responseId\": \"8dd0fb8d-aa1c-4b70-a636-5c7880e6d5df\",\n      \"isCorrelationId\": \"d5a18175-7b48-4581-8260-24ccfb10935d\"\n    },\n    \"responseHeader\": {\n      \"responseTimestamp\": \"2026-02-09 10:09:30.256\",\n      \"responseType\": \"ack\",\n      \"responseCode\": \"accepted\"\n    }\n  }\n}",
+    "response_type": "ack",
+    "workertransactionstatus": 1,
+    "sagTransresponsecode": "CREATED",
+    "sagTransresponse_description": "Transaction created",
+    "sagTranserrorcode": null,
+    "sagTranserror_description": null,
+    "callback_data": "{\n  \"isInfo\": {\n    \"senderMessageId\": \"593329e7-3169-4f46-9a69-262b64f24da9\",\n    \"serviceId\": \"FACS-SALARYDAY-TRANSACTION-01\",\n    \"responseId\": \"f1962a58-2215-4b2c-9044-981ce413e18e\",\n    \"isCorrelationId\": \"d5a18175-7b48-4581-8260-24ccfb10935d\"\n  },\n  \"responseHeader\": {\n    \"totalCount\": 1,\n    \"responseTimestamp\": \"2026-02-09 10:09:41.964\",\n    \"clientIntegrationId\": \"HYT0002\",\n    \"clientProfile\": \"FACHYTQ1\",\n    \"responseType\": \"LOAD\",\n    \"responseCode\": \"PROCESSED\",\n    \"nativeMsgId\": \"63b92ffe-ce4d-40fa-b2e3-1ec83097fe9b\"\n  },\n  \"responseDetail\": {\n    \"transactions\": [\n      {\n        \"transactionId\": \"de7bc20e-8834-475d-b7ab-a537fb9f278d\",\n        \"serviceType\": \"EFTPAYMENT\",\n        \"transactionAmount\": \"300\",\n        \"effectiveDate\": \"2026-02-09\",\n        \"actionDate\": \"2026-02-09\",\n        \"nativeTransactionId\": \"P926 -EF-000000490-00000100\",\n        \"transactionResponse\": {\n          \"responseType\": \"CREATED\",\n          \"responseDescription\": \"Transaction created\"\n        },\n        \"transactionError\": {\n          \"errorCode\": \"\",\n          \"errorDescription\": \"\"\n        }\n      }\n    ]\n  }\n}"
+  }
+]
+Callback_data extracted fields: {
+  cbTransactionId: 'de7bc20e-8834-475d-b7ab-a537fb9f278d',
+  cbNativeTransactionId: 'P926 -EF-000000490-00000100',
+  cbSenderMessageId: '593329e7-3169-4f46-9a69-262b64f24da9'
+}

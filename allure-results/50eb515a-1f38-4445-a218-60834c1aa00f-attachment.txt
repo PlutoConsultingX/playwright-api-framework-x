@@ -1,0 +1,198 @@
+[INFO] Generating token using password grant...
+[object Object]
+[INFO] Token generated successfully.
+2026-02-24T10:01:59
+2026-02-24T10:01:59
+{
+  "workflowID": "c5d1f3b5-508e-4f47-9997-a4912d486466",
+  "clientCorrelationID": "7406ce2d-f67e-4ec3-8979-4f6e44a29469",
+  "requestDate": "2026-02-24T10:01:59",
+  "totalCount": 1,
+  "transactions": [
+    {
+      "transactionID": "06871fb4-0b61-4a8e-95bf-f119082b78db",
+      "transactionAmount": 300,
+      "actionDate": "2026-02-24",
+      "subjectReference": "SREF000-23042025",
+      "clientReference": "CREF000-23042025",
+      "mandateReference": "00032024091612QRZ2ZDWW",
+      "contractReference": "Thato Auto",
+      "trackingDays": 10,
+      "collectionReoccurance": "OOFF",
+      "subjectDetails": {
+        "accountNumber": "62006677069",
+        "accountType": "02",
+        "branchCode": "250655",
+        "country": "ZAF",
+        "idType": "EntityRegistrationNumber",
+        "idValue": "1951/000009/07",
+        "initials": "SK",
+        "firstName": "john",
+        "lastName": "doe",
+        "phoneNumber": "+27721234567",
+        "emailAddress": "Hyphen@RMB.com",
+        "profileReference": "Thatos"
+      }
+    }
+  ]
+}
+API Validation Response Status: 200
+API Validation Response Body: {
+  "success": true,
+  "message": [
+    "Total transactions posted: 1",
+    "Total valid transactions saved: 1",
+    "Total invalid transactions: 0"
+  ],
+  "clientCorrelationID": "7406ce2d-f67e-4ec3-8979-4f6e44a29469",
+  "hyphenCorrelationID": "e11ac614-360c-417b-9efd-7a7457597b1e"
+}
+CorrelationID from validation response : 7406ce2d-f67e-4ec3-8979-4f6e44a29469
+DB Result validation (attempt 1): []
+DB Poll successful SAG (attempt 1): []
+No callback_data yet — retrying in 1000ms
+DB Poll successful SAG (attempt 2): []
+No callback_data yet — retrying in 1000ms
+DB Poll successful SAG (attempt 3): []
+No callback_data yet — retrying in 1000ms
+DB Poll successful SAG (attempt 4): []
+No callback_data yet — retrying in 1000ms
+DB Poll successful SAG (attempt 5): []
+No callback_data yet — retrying in 1000ms
+DB Poll for failed SAG (attempt 1): [
+  {
+    "workflow_execution_id": "c80c9743-f6bb-467c-b434-4832bbe5dae4",
+    "transaction_id": "5e72e65e-1c8f-46a5-9195-7c9ee95a7800",
+    "client_transaction_id": "06871fb4-0b61-4a8e-95bf-f119082b78db",
+    "transaction_item_id": "7b43fe42-b96e-432a-851c-bf95a9407a29",
+    "child_workflow_execution_id": "b9b25957-6f9d-3c78-9ba9-d9cf02712929",
+    "trxBatchStatus": "In Progress",
+    "trxStatus": "In progress",
+    "trxItemDetailStatus": "In progress",
+    "service_name": "SALARY_EFT_PAYMENTS",
+    "transaction_item_detail_id": "1a5a41fc-dc54-4079-a3c9-c811e5ebbd3d",
+    "transaction_item_detail_run_status_name": "In progress",
+    "response_manager_code": null,
+    "response_manager_exception_type": null,
+    "response_manager_message": null,
+    "response_data": null,
+    "response_reference": null,
+    "sagrequestpayload": "{\n  \"transactionId\": \"19a09cc3-7e63-4aac-b25a-05b11991890f\",\n  \"beneficiaryAccountNumber\": \"62006677069\",\n  \"branchCode\": \"250655\",\n  \"accountType\": \"2\",\n  \"serviceType\": \"EFTPAYMENT\",\n  \"transactionType\": \"P926\",\n  \"documentType\": \"EF\",\n  \"customerName\": \"john doe\",\n  \"napsBeneficiaryCode\": \"\",\n  \"globalRecipient\": \"\",\n  \"transactionAmount\": \"300\",\n  \"actionDate\": \"2026-02-24\",\n  \"reference1\": \"SREF000-23042025\",\n  \"reference2\": \"CREF000-23042025\",\n  \"reference3\": \"\",\n  \"bicCode\": \"\",\n  \"processingOption1\": \"I\",\n  \"processingOption2\": \"S\",\n  \"mandateReference\": \"\",\n  \"collectionReoccurence\": \"OOFF\",\n  \"contractReference\": \"Thato Auto\",\n  \"emailAddress\": \"Hyphen@RMB.com\",\n  \"cellphoneNumber\": \"+27721234567\"\n}",
+    "senderID": "2a5fcddf-ed25-48a6-8028-a0548af6179e",
+    "transactionIDSAGReqPayload": "19a09cc3-7e63-4aac-b25a-05b11991890f",
+    "response_payload_data": null,
+    "response_type": null,
+    "workertransactionstatus": 1
+  }
+]
+Generated new nativeTransactionId: P926 -EF-000000170-00000100
+DB Poll for failed SAG (attempt 2): [
+  {
+    "workflow_execution_id": "c80c9743-f6bb-467c-b434-4832bbe5dae4",
+    "transaction_id": "5e72e65e-1c8f-46a5-9195-7c9ee95a7800",
+    "client_transaction_id": "06871fb4-0b61-4a8e-95bf-f119082b78db",
+    "transaction_item_id": "7b43fe42-b96e-432a-851c-bf95a9407a29",
+    "child_workflow_execution_id": "b9b25957-6f9d-3c78-9ba9-d9cf02712929",
+    "trxBatchStatus": "In Progress",
+    "trxStatus": "In progress",
+    "trxItemDetailStatus": "In progress",
+    "service_name": "SALARY_EFT_PAYMENTS",
+    "transaction_item_detail_id": "1a5a41fc-dc54-4079-a3c9-c811e5ebbd3d",
+    "transaction_item_detail_run_status_name": "In progress",
+    "response_manager_code": null,
+    "response_manager_exception_type": null,
+    "response_manager_message": null,
+    "response_data": null,
+    "response_reference": null,
+    "sagrequestpayload": "{\n  \"transactionId\": \"19a09cc3-7e63-4aac-b25a-05b11991890f\",\n  \"beneficiaryAccountNumber\": \"62006677069\",\n  \"branchCode\": \"250655\",\n  \"accountType\": \"2\",\n  \"serviceType\": \"EFTPAYMENT\",\n  \"transactionType\": \"P926\",\n  \"documentType\": \"EF\",\n  \"customerName\": \"john doe\",\n  \"napsBeneficiaryCode\": \"\",\n  \"globalRecipient\": \"\",\n  \"transactionAmount\": \"300\",\n  \"actionDate\": \"2026-02-24\",\n  \"reference1\": \"SREF000-23042025\",\n  \"reference2\": \"CREF000-23042025\",\n  \"reference3\": \"\",\n  \"bicCode\": \"\",\n  \"processingOption1\": \"I\",\n  \"processingOption2\": \"S\",\n  \"mandateReference\": \"\",\n  \"collectionReoccurence\": \"OOFF\",\n  \"contractReference\": \"Thato Auto\",\n  \"emailAddress\": \"Hyphen@RMB.com\",\n  \"cellphoneNumber\": \"+27721234567\"\n}",
+    "senderID": "2a5fcddf-ed25-48a6-8028-a0548af6179e",
+    "transactionIDSAGReqPayload": "19a09cc3-7e63-4aac-b25a-05b11991890f",
+    "response_payload_data": null,
+    "response_type": null,
+    "workertransactionstatus": 1
+  }
+]
+Generated new nativeTransactionId: P926 -EF-000000168-00000100
+DB Poll for failed SAG (attempt 3): [
+  {
+    "workflow_execution_id": "c80c9743-f6bb-467c-b434-4832bbe5dae4",
+    "transaction_id": "5e72e65e-1c8f-46a5-9195-7c9ee95a7800",
+    "client_transaction_id": "06871fb4-0b61-4a8e-95bf-f119082b78db",
+    "transaction_item_id": "7b43fe42-b96e-432a-851c-bf95a9407a29",
+    "child_workflow_execution_id": "b9b25957-6f9d-3c78-9ba9-d9cf02712929",
+    "trxBatchStatus": "In Progress",
+    "trxStatus": "In progress",
+    "trxItemDetailStatus": "In progress",
+    "service_name": "SALARY_EFT_PAYMENTS",
+    "transaction_item_detail_id": "1a5a41fc-dc54-4079-a3c9-c811e5ebbd3d",
+    "transaction_item_detail_run_status_name": "In progress",
+    "response_manager_code": null,
+    "response_manager_exception_type": null,
+    "response_manager_message": null,
+    "response_data": null,
+    "response_reference": null,
+    "sagrequestpayload": "{\n  \"transactionId\": \"19a09cc3-7e63-4aac-b25a-05b11991890f\",\n  \"beneficiaryAccountNumber\": \"62006677069\",\n  \"branchCode\": \"250655\",\n  \"accountType\": \"2\",\n  \"serviceType\": \"EFTPAYMENT\",\n  \"transactionType\": \"P926\",\n  \"documentType\": \"EF\",\n  \"customerName\": \"john doe\",\n  \"napsBeneficiaryCode\": \"\",\n  \"globalRecipient\": \"\",\n  \"transactionAmount\": \"300\",\n  \"actionDate\": \"2026-02-24\",\n  \"reference1\": \"SREF000-23042025\",\n  \"reference2\": \"CREF000-23042025\",\n  \"reference3\": \"\",\n  \"bicCode\": \"\",\n  \"processingOption1\": \"I\",\n  \"processingOption2\": \"S\",\n  \"mandateReference\": \"\",\n  \"collectionReoccurence\": \"OOFF\",\n  \"contractReference\": \"Thato Auto\",\n  \"emailAddress\": \"Hyphen@RMB.com\",\n  \"cellphoneNumber\": \"+27721234567\"\n}",
+    "senderID": "2a5fcddf-ed25-48a6-8028-a0548af6179e",
+    "transactionIDSAGReqPayload": "19a09cc3-7e63-4aac-b25a-05b11991890f",
+    "response_payload_data": null,
+    "response_type": null,
+    "workertransactionstatus": 1
+  }
+]
+Generated new nativeTransactionId: P926 -EF-000000155-00000100
+DB Poll for failed SAG (attempt 4): [
+  {
+    "workflow_execution_id": "c80c9743-f6bb-467c-b434-4832bbe5dae4",
+    "transaction_id": "5e72e65e-1c8f-46a5-9195-7c9ee95a7800",
+    "client_transaction_id": "06871fb4-0b61-4a8e-95bf-f119082b78db",
+    "transaction_item_id": "7b43fe42-b96e-432a-851c-bf95a9407a29",
+    "child_workflow_execution_id": "b9b25957-6f9d-3c78-9ba9-d9cf02712929",
+    "trxBatchStatus": "In Progress",
+    "trxStatus": "In progress",
+    "trxItemDetailStatus": "In progress",
+    "service_name": "SALARY_EFT_PAYMENTS",
+    "transaction_item_detail_id": "1a5a41fc-dc54-4079-a3c9-c811e5ebbd3d",
+    "transaction_item_detail_run_status_name": "In progress",
+    "response_manager_code": null,
+    "response_manager_exception_type": null,
+    "response_manager_message": null,
+    "response_data": null,
+    "response_reference": null,
+    "sagrequestpayload": "{\n  \"transactionId\": \"19a09cc3-7e63-4aac-b25a-05b11991890f\",\n  \"beneficiaryAccountNumber\": \"62006677069\",\n  \"branchCode\": \"250655\",\n  \"accountType\": \"2\",\n  \"serviceType\": \"EFTPAYMENT\",\n  \"transactionType\": \"P926\",\n  \"documentType\": \"EF\",\n  \"customerName\": \"john doe\",\n  \"napsBeneficiaryCode\": \"\",\n  \"globalRecipient\": \"\",\n  \"transactionAmount\": \"300\",\n  \"actionDate\": \"2026-02-24\",\n  \"reference1\": \"SREF000-23042025\",\n  \"reference2\": \"CREF000-23042025\",\n  \"reference3\": \"\",\n  \"bicCode\": \"\",\n  \"processingOption1\": \"I\",\n  \"processingOption2\": \"S\",\n  \"mandateReference\": \"\",\n  \"collectionReoccurence\": \"OOFF\",\n  \"contractReference\": \"Thato Auto\",\n  \"emailAddress\": \"Hyphen@RMB.com\",\n  \"cellphoneNumber\": \"+27721234567\"\n}",
+    "senderID": "2a5fcddf-ed25-48a6-8028-a0548af6179e",
+    "transactionIDSAGReqPayload": "19a09cc3-7e63-4aac-b25a-05b11991890f",
+    "response_payload_data": null,
+    "response_type": null,
+    "workertransactionstatus": 1
+  }
+]
+Generated new nativeTransactionId: P926 -EF-000000156-00000100
+DB Poll for failed SAG (attempt 5): [
+  {
+    "workflow_execution_id": "c80c9743-f6bb-467c-b434-4832bbe5dae4",
+    "transaction_id": "5e72e65e-1c8f-46a5-9195-7c9ee95a7800",
+    "client_transaction_id": "06871fb4-0b61-4a8e-95bf-f119082b78db",
+    "transaction_item_id": "7b43fe42-b96e-432a-851c-bf95a9407a29",
+    "child_workflow_execution_id": "b9b25957-6f9d-3c78-9ba9-d9cf02712929",
+    "trxBatchStatus": "In Progress",
+    "trxStatus": "In progress",
+    "trxItemDetailStatus": "In progress",
+    "service_name": "SALARY_EFT_PAYMENTS",
+    "transaction_item_detail_id": "1a5a41fc-dc54-4079-a3c9-c811e5ebbd3d",
+    "transaction_item_detail_run_status_name": "In progress",
+    "response_manager_code": null,
+    "response_manager_exception_type": null,
+    "response_manager_message": null,
+    "response_data": null,
+    "response_reference": null,
+    "sagrequestpayload": "{\n  \"transactionId\": \"19a09cc3-7e63-4aac-b25a-05b11991890f\",\n  \"beneficiaryAccountNumber\": \"62006677069\",\n  \"branchCode\": \"250655\",\n  \"accountType\": \"2\",\n  \"serviceType\": \"EFTPAYMENT\",\n  \"transactionType\": \"P926\",\n  \"documentType\": \"EF\",\n  \"customerName\": \"john doe\",\n  \"napsBeneficiaryCode\": \"\",\n  \"globalRecipient\": \"\",\n  \"transactionAmount\": \"300\",\n  \"actionDate\": \"2026-02-24\",\n  \"reference1\": \"SREF000-23042025\",\n  \"reference2\": \"CREF000-23042025\",\n  \"reference3\": \"\",\n  \"bicCode\": \"\",\n  \"processingOption1\": \"I\",\n  \"processingOption2\": \"S\",\n  \"mandateReference\": \"\",\n  \"collectionReoccurence\": \"OOFF\",\n  \"contractReference\": \"Thato Auto\",\n  \"emailAddress\": \"Hyphen@RMB.com\",\n  \"cellphoneNumber\": \"+27721234567\"\n}",
+    "senderID": "2a5fcddf-ed25-48a6-8028-a0548af6179e",
+    "transactionIDSAGReqPayload": "19a09cc3-7e63-4aac-b25a-05b11991890f",
+    "response_payload_data": null,
+    "response_type": null,
+    "workertransactionstatus": 1
+  }
+]
+Generated new nativeTransactionId: P926 -EF-000000152-00000100
+Waiting for DB record... (1/5)
+Database results after validation  []

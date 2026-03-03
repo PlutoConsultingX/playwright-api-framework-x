@@ -1,0 +1,61 @@
+[INFO] Generating token using password grant...
+[object Object]
+[INFO] Token generated successfully.
+2026-02-10T12:58:34
+2026-02-10T12:58:34
+{
+  "workflowID": "c5d1f3b5-508e-4f47-9997-a4912d486466",
+  "clientCorrelationID": "2b354a8a-8817-455d-8e10-a57ddc11533b",
+  "requestDate": "2026-02-10T12:58:34",
+  "totalCount": 1,
+  "transactions": [
+    {
+      "transactionID": "28e8301a-e9df-4674-8094-bd705fe7c380",
+      "transactionAmount": 300,
+      "actionDate": "2026-02-10",
+      "subjectReference": "SREF000-23042025",
+      "clientReference": "CREF000-23042025",
+      "mandateReference": "00032024091612QRZ2ZDWW",
+      "contractReference": "Thato Auto",
+      "trackingDays": 10,
+      "collectionReoccurance": "OOFF",
+      "subjectDetails": {
+        "accountNumber": "62006677069",
+        "accountType": "02",
+        "branchCode": "250655",
+        "country": "ZAF",
+        "idType": "EntityRegistrationNumber",
+        "idValue": "1951/000009/07",
+        "initials": "SK",
+        "firstName": "john",
+        "lastName": "doe",
+        "phoneNumber": "+27721234567",
+        "emailAddress": "Hyphen@RMB.com",
+        "profileReference": "Thatos"
+      }
+    }
+  ]
+}
+API Validation Response Status: 200
+API Validation Response Body: {
+  "success": true,
+  "message": [
+    "Total transactions posted: 1",
+    "Total valid transactions saved: 1",
+    "Total invalid transactions: 0"
+  ],
+  "clientCorrelationID": "2b354a8a-8817-455d-8e10-a57ddc11533b",
+  "hyphenCorrelationID": "6da32f7b-969e-41b1-a0f6-d6e8c3894c77"
+}
+CorrelationID from validation response : 2b354a8a-8817-455d-8e10-a57ddc11533b
+DB Result validation (attempt 1): []
+DB Poll successful SAG (attempt 1): []
+No callback_data yet — retrying in 1000ms
+DB Poll successful SAG (attempt 2): []
+No callback_data yet — retrying in 1000ms
+DB Poll successful SAG (attempt 3): []
+No callback_data yet — retrying in 1000ms
+DB Poll successful SAG (attempt 4): []
+No callback_data yet — retrying in 1000ms
+DB Poll successful SAG (attempt 5): []
+No callback_data yet — retrying in 1000ms

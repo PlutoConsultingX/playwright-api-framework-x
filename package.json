@@ -1,0 +1,19 @@
+{
+  "name": "playwright-api-framework",
+  "version": "1.0.0",
+  "type": "module",
+  "devDependencies": {
+    "@playwright/test": "^1.57.0",
+    "allure-playwright": "^3.4.3"
+  },
+  "scripts": {
+    "test": "npx playwright test",
+    "test:dev": "ENV=dev npx playwright test",
+    "test:qa": "ENV=qa npx playwright test"
+  },
+  "dependencies": {
+    "dotenv": "^17.2.3",
+    "mysql2": "^3.16.0",
+    "uuid": "^13.0.0"
+  }
+}

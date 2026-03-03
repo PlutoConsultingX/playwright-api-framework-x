@@ -1,0 +1,44 @@
+[INFO] Generating token using password grant...
+[INFO] Token generated successfully.
+2026-03-03T18:45:57
+2026-03-03T18:45:57
+{
+  "workflowID": "c5d1f3b5-508e-4f47-9997-a4912d486466",
+  "clientCorrelationID": "f4026107-0778-48fe-9c47-e80a1217b1fc",
+  "requestDate": "2026-03-03T18:45:57",
+  "totalCount": 1,
+  "transactions": [
+    {
+      "transactionID": "463a6996-7ad7-4832-821b-0cee6a33dff4",
+      "transactionAmount": 300,
+      "actionDate": "2026-03-03",
+      "subjectReference": "SREF000-23042025",
+      "clientReference": "CREF000-23042025",
+      "mandateReference": "00032024091612QRZ2ZDWW",
+      "contractReference": "Thato Auto",
+      "trackingDays": 10,
+      "collectionReoccurance": "OOFF",
+      "subjectDetails": {
+        "accountNumber": "62006677069",
+        "accountType": "02",
+        "branchCode": "250655",
+        "country": "ZAF",
+        "idType": "EntityRegistrationNumber",
+        "idValue": "1951/000009/07",
+        "initials": "SK",
+        "firstName": "john",
+        "lastName": "doe",
+        "phoneNumber": "+27721234567",
+        "emailAddress": "Hyphen@RMB.com",
+        "profileReference": "Thatos"
+      }
+    }
+  ]
+}
+API Validation Response Status: 500
+API Validation Response Body: {
+  "success": false,
+  "message": [
+    "Required request header 'traceID' for method parameter type UUID is not present"
+  ]
+}

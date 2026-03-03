@@ -1,0 +1,60 @@
+[INFO] Generating token using password grant...
+[INFO] Token generated successfully.
+2026-03-03T18:55:44
+Validation Payload: {
+  "workflowID": "99590d04-add1-4f6f-b025-61ecb93b82a6",
+  "clientCorrelationID": "16ae534d-61da-41a8-b665-b01e29f11a08",
+  "requestDate": "2026-03-03T18:55:44",
+  "totalCount": 1,
+  "transactions": [
+    {
+      "transactionID": "43c030b8-ea10-41bf-aaf6-c7753431f4a8",
+      "transactionAmount": 300,
+      "actionDate": "2026-03-03",
+      "subjectReference": "SREF000-06052025",
+      "clientReference": "CREF000-06052025",
+      "mandateReference": "00032024091612QRZ2ZDWW",
+      "contractReference": "",
+      "trackingDays": 10,
+      "collectionReoccurance": "OOFF",
+      "subjectDetails": {
+        "accountNumber": "62006677069",
+        "accountType": "02",
+        "branchCode": "250655",
+        "country": "ZAF",
+        "idType": "SouthAfricanID",
+        "idValue": "5010207660089",
+        "initials": "SK",
+        "firstName": "Thato",
+        "lastName": "Automation",
+        "phoneNumber": "+27721234567",
+        "emailAddress": "Hyphen@RMB.com",
+        "profileReference": "Venay"
+      }
+    }
+  ]
+}
+API Validation Response Status: 200
+API Validation Response Body: {
+  "success": true,
+  "message": [
+    "Total transactions posted: 1",
+    "Total valid transactions saved: 1",
+    "Total invalid transactions: 0"
+  ],
+  "clientCorrelationID": "16ae534d-61da-41a8-b665-b01e29f11a08",
+  "hyphenCorrelationID": "8135bec0-8c35-44f7-b86b-955d0a99d4b1"
+}
+CorrelationID from validation response : 16ae534d-61da-41a8-b665-b01e29f11a08
+DB Result validation (attempt 1): []
+DB Poll successful SAG (attempt 1): []
+No callback_data yet — retrying in 1000ms
+DB Poll successful SAG (attempt 2): []
+No callback_data yet — retrying in 1000ms
+DB Poll successful SAG (attempt 3): []
+No callback_data yet — retrying in 1000ms
+DB Poll successful SAG (attempt 4): []
+No callback_data yet — retrying in 1000ms
+DB Poll successful SAG (attempt 5): []
+No callback_data yet — retrying in 1000ms
+DB Poll for failed SAG (attempt 1): []

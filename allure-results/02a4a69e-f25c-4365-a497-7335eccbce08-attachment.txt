@@ -1,0 +1,83 @@
+[INFO] Generating token using password grant...
+[object Object]
+[INFO] Token generated successfully.
+2026-02-10T13:53:12
+2026-02-10T13:53:12
+{
+  "workflowID": "c5d1f3b5-508e-4f47-9997-a4912d486466",
+  "clientCorrelationID": "0f4cd6a6-2ce7-4b5c-8216-7a251b17d97e",
+  "requestDate": "2026-02-10T13:53:12",
+  "totalCount": 1,
+  "transactions": [
+    {
+      "transactionID": "4d196f4c-365f-4b0b-bc35-eab5b47afb7e",
+      "transactionAmount": 300,
+      "actionDate": "2026-02-10",
+      "subjectReference": "SREF000-23042025",
+      "clientReference": "CREF000-23042025",
+      "mandateReference": "00032024091612QRZ2ZDWW",
+      "contractReference": "Thato Auto",
+      "trackingDays": 10,
+      "collectionReoccurance": "OOFF",
+      "subjectDetails": {
+        "accountNumber": "62006677069",
+        "accountType": "02",
+        "branchCode": "250655",
+        "country": "ZAF",
+        "idType": "EntityRegistrationNumber",
+        "idValue": "1951/000009/07",
+        "initials": "SK",
+        "firstName": "john",
+        "lastName": "doe",
+        "phoneNumber": "+27721234567",
+        "emailAddress": "Hyphen@RMB.com",
+        "profileReference": "Thatos"
+      }
+    }
+  ]
+}
+API Validation Response Status: 200
+API Validation Response Body: {
+  "success": true,
+  "message": [
+    "Total transactions posted: 1",
+    "Total valid transactions saved: 1",
+    "Total invalid transactions: 0"
+  ],
+  "clientCorrelationID": "0f4cd6a6-2ce7-4b5c-8216-7a251b17d97e",
+  "hyphenCorrelationID": "31158be4-300b-4c23-9ade-b286617958a6"
+}
+CorrelationID from validation response : 0f4cd6a6-2ce7-4b5c-8216-7a251b17d97e
+DB Result validation (attempt 1): []
+Waiting for DB record... (1/15)
+DB Result validation (attempt 2): []
+Waiting for DB record... (2/15)
+DB Result validation (attempt 3): []
+Waiting for DB record... (3/15)
+DB Result validation (attempt 4): [
+  {
+    "workflow_execution_id": "acc406e8-1c38-4f19-8769-d94e5e20b4bd",
+    "transaction_id": "c7dc53ff-a40d-438f-97a7-808dd8896ccf",
+    "client_transaction_id": "4d196f4c-365f-4b0b-bc35-eab5b47afb7e",
+    "transaction_item_id": "2768e672-2704-4a79-97ce-13bf440054e8",
+    "child_workflow_execution_id": "5bf84759-08c0-3d9d-b735-61d67ff6331d",
+    "trxBatchStatus": "In Progress",
+    "trxStatus": "In progress",
+    "trxItemDetailStatus": "In progress",
+    "service_name": "SALARY_EFT_PAYMENTS",
+    "transaction_item_detail_id": "05cadd72-2912-4572-a0a2-b348c3c93707",
+    "transaction_item_detail_run_status_name": "In progress",
+    "response_manager_code": null,
+    "response_manager_exception_type": null,
+    "response_manager_message": null,
+    "response_data": null,
+    "response_reference": null,
+    "sagrequestpayload": "{\n  \"transactionId\": \"cc61efe9-434b-42f4-af20-b2e2f9cb9361\",\n  \"beneficiaryAccountNumber\": \"62006677069\",\n  \"branchCode\": \"250655\",\n  \"accountType\": \"2\",\n  \"serviceType\": \"EFTPAYMENT\",\n  \"transactionType\": \"P926\",\n  \"documentType\": \"EF\",\n  \"customerName\": \"john doe\",\n  \"napsBeneficiaryCode\": \"\",\n  \"globalRecipient\": \"\",\n  \"transactionAmount\": \"300\",\n  \"actionDate\": \"2026-02-10\",\n  \"reference1\": \"SREF000-23042025\",\n  \"reference2\": \"CREF000-23042025\",\n  \"reference3\": \"\",\n  \"bicCode\": \"\",\n  \"processingOption1\": \"I\",\n  \"processingOption2\": \"S\",\n  \"mandateReference\": \"\",\n  \"collectionReoccurence\": \"OOFF\",\n  \"contractReference\": \"Thato Auto\",\n  \"emailAddress\": \"Hyphen@RMB.com\",\n  \"cellphoneNumber\": \"+27721234567\"\n}",
+    "senderID": "9a19565d-4552-4aa7-98c4-383a4d657b1f",
+    "transactionIDSAGReqPayload": "cc61efe9-434b-42f4-af20-b2e2f9cb9361",
+    "response_payload_data": null,
+    "response_type": null,
+    "workertransactionstatus": 1
+  }
+]
+Database results after validation  undefined

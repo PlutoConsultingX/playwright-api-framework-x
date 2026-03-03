@@ -1,0 +1,19 @@
+[INFO] Generating token using password grant...
+[object Object]
+[INFO] Token generated successfully.
+Step 2 using values from Step 1: {
+  transactionId: 'e7e47c4d-0065-486d-8b0f-3fe6c6f2deb5',
+  senderMessageId: 'd676608d-1185-4dd3-aac2-ab1a9a75f98d',
+  correlationId: 'cf088767-af88-447d-92eb-1e48fdd4446c'
+}
+DB Poll (attempt 1): []
+No callback_data yet — retrying in 2000ms
+DB Poll (attempt 2): []
+No callback_data yet — retrying in 2000ms
+DB Poll (attempt 3): []
+No callback_data yet — retrying in 2000ms
+DB Poll (attempt 4): []
+No callback_data yet — retrying in 2000ms
+DB Poll (attempt 5): []
+No callback_data yet — retrying in 2000ms
+Generated new nativeTransactionId: P926 -EF-000000164-00000100

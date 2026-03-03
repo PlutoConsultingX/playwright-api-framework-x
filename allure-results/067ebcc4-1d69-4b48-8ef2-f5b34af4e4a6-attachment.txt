@@ -1,0 +1,45 @@
+[INFO] Generating token using password grant...
+[INFO] Token generated successfully.
+2026-03-03T18:54:33
+Validation Payload: {
+  "workflowID": "99590d04-add1-4f6f-b025-61ecb93b82a6",
+  "clientCorrelationID": "1c1d6e26-d944-4a05-8509-105953f2e465",
+  "requestDate": "2026-03-03T18:54:33",
+  "totalCount": 1,
+  "transactions": [
+    {
+      "transactionID": "19745a78-cce6-4b8b-b64e-57200e82a044",
+      "transactionAmount": 300,
+      "actionDate": "2026-03-03",
+      "subjectReference": "SREF000-06052025",
+      "clientReference": "CREF000-06052025",
+      "mandateReference": "00032024091612QRZ2ZDWW",
+      "contractReference": "",
+      "trackingDays": 10,
+      "collectionReoccurance": "OOFF",
+      "subjectDetails": {
+        "accountNumber": "62006677069",
+        "accountType": "02",
+        "branchCode": "250655",
+        "country": "ZAF",
+        "idType": "SouthAfricanID",
+        "idValue": "5010207660089",
+        "initials": "SK",
+        "firstName": "Thato",
+        "lastName": "Automation",
+        "phoneNumber": "+27721234567",
+        "emailAddress": "Hyphen@RMB.com",
+        "profileReference": "Ram"
+      }
+    }
+  ]
+}
+API Validation Response Status: 400
+API Validation Response Body: {
+  "success": false,
+  "message": [
+    "Invalid transaction channel"
+  ],
+  "clientCorrelationID": "1c1d6e26-d944-4a05-8509-105953f2e465",
+  "hyphenCorrelationID": "ffd93c6c-ae58-4fd9-bddb-23bc246ab36f"
+}

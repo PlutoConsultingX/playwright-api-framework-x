@@ -1,0 +1,103 @@
+[INFO] Generating token using password grant...
+[object Object]
+[INFO] Token generated successfully.
+Processed to Bank payload: {
+  "Response": {
+    "ISInfo": {
+      "serviceId": "FACS-SALARYDAY-TRANSACTION-01",
+      "responseId": "199705fc-8dac-4aa7-bd93-8b330ec7249b",
+      "isCorrelationId": "eb9cbede-45ad-4169-bc5c-3b47ebbb6dc3",
+      "senderMessageId": "482012f2-a9dc-4abc-87fb-19e6284b0ccf"
+    },
+    "responseDetail": {
+      "transactions": [
+        {
+          "transactionId": "3a5a9e87-2cc4-490a-98de-83d8170b9d97",
+          "actionDate": "2026-02-06",
+          "effectiveDate": "2026-02-06",
+          "nativeTransactionId": "P926 -EF-000000476-00000100",
+          "serviceType": "EFTPAYMENT",
+          "transactionError": {
+            "errorCode": "",
+            "errorDescription": ""
+          },
+          "transactionAmount": "100",
+          "transactionResponse": {
+            "responseType": "CASHED",
+            "responseDescription": "Transaction successful"
+          }
+        }
+      ]
+    },
+    "responseHeader": {
+      "totalCount": 1,
+      "responseCode": "PROCESSED",
+      "responseType": "RESPONSE",
+      "clientProfile": "FACHYTQ1",
+      "responseTimestamp": "2026-02-06 08:38:29.449",
+      "nativeMsgId": "11049bd1-5fea-4bb2-b97e-0afa064ac82a",
+      "clientIntegrationId": "HYT0002"
+    }
+  }
+}
+Sending Cashed Body: {
+  "Response": {
+    "ISInfo": {
+      "serviceId": "FACS-SALARYDAY-TRANSACTION-01",
+      "responseId": "199705fc-8dac-4aa7-bd93-8b330ec7249b",
+      "isCorrelationId": "eb9cbede-45ad-4169-bc5c-3b47ebbb6dc3",
+      "senderMessageId": "482012f2-a9dc-4abc-87fb-19e6284b0ccf"
+    },
+    "responseDetail": {
+      "transactions": [
+        {
+          "transactionId": "3a5a9e87-2cc4-490a-98de-83d8170b9d97",
+          "actionDate": "2026-02-06",
+          "effectiveDate": "2026-02-06",
+          "nativeTransactionId": "P926 -EF-000000476-00000100",
+          "serviceType": "EFTPAYMENT",
+          "transactionError": {
+            "errorCode": "",
+            "errorDescription": ""
+          },
+          "transactionAmount": "100",
+          "transactionResponse": {
+            "responseType": "CASHED",
+            "responseDescription": "Transaction successful"
+          }
+        }
+      ]
+    },
+    "responseHeader": {
+      "totalCount": 1,
+      "responseCode": "PROCESSED",
+      "responseType": "RESPONSE",
+      "clientProfile": "FACHYTQ1",
+      "responseTimestamp": "2026-02-06 08:38:29.449",
+      "nativeMsgId": "11049bd1-5fea-4bb2-b97e-0afa064ac82a",
+      "clientIntegrationId": "HYT0002"
+    }
+  }
+}
+Cashed URL: http://10.10.21.65:9183/workflow-worker-eft-payments-salaryday/api/v1/callback
+Cashed status: 200
+Cashed response body: {
+  "versionNumber": 1,
+  "traceId": "5727fc2a-78be-4b76-a3c3-2dcebf70375a",
+  "correlationId": "72821ba4-6b3b-41c8-8438-f9554fc495e5",
+  "result": {
+    "success": true,
+    "origin": "WORKER_SERVICE"
+  },
+  "profile": {
+    "zone": "SAT",
+    "lang": "ENG",
+    "country": "USA",
+    "offset": "+02:00",
+    "requestDate": "2026-02-06 08:38:29.973",
+    "responseDate": "2026-02-06 08:38:30.050",
+    "hostDateUtc": "2026-02-06 06:38:29.974",
+    "hostDate": "2026-02-06 08:38:29.974",
+    "durationInMillis": 76
+  }
+}

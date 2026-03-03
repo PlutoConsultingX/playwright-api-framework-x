@@ -1,0 +1,700 @@
+[INFO] Generating token using password grant...
+[object Object]
+[INFO] Token generated successfully.
+2026-02-10T12:46:52
+2026-02-10T12:46:52
+{
+  "workflowID": "c5d1f3b5-508e-4f47-9997-a4912d486466",
+  "clientCorrelationID": "27cd9eb6-b2cc-4602-bf1b-945aff4fad62",
+  "requestDate": "2026-02-10T12:46:52",
+  "totalCount": 1,
+  "transactions": [
+    {
+      "transactionID": "cc9ef61e-566e-4be7-a699-4cd0aca2dfbf",
+      "transactionAmount": 300,
+      "actionDate": "2026-02-10",
+      "subjectReference": "SREF000-23042025",
+      "clientReference": "CREF000-23042025",
+      "mandateReference": "00032024091612QRZ2ZDWW",
+      "contractReference": "Thato Auto",
+      "trackingDays": 10,
+      "collectionReoccurance": "OOFF",
+      "subjectDetails": {
+        "accountNumber": "62006677069",
+        "accountType": "02",
+        "branchCode": "250655",
+        "country": "ZAF",
+        "idType": "EntityRegistrationNumber",
+        "idValue": "1951/000009/07",
+        "initials": "SK",
+        "firstName": "john",
+        "lastName": "doe",
+        "phoneNumber": "+27721234567",
+        "emailAddress": "Hyphen@RMB.com",
+        "profileReference": "Thatos"
+      }
+    }
+  ]
+}
+API Validation Response Status: 200
+API Validation Response Body: {
+  "success": true,
+  "message": [
+    "Total transactions posted: 1",
+    "Total valid transactions saved: 1",
+    "Total invalid transactions: 0"
+  ],
+  "clientCorrelationID": "27cd9eb6-b2cc-4602-bf1b-945aff4fad62",
+  "hyphenCorrelationID": "70be9643-dade-4522-92c0-b4799a2aeeb0"
+}
+CorrelationID from validation response : 27cd9eb6-b2cc-4602-bf1b-945aff4fad62
+DB Result validation (attempt 1): []
+DB Poll successful SAG (attempt 1): [
+  {
+    "workflow_execution_id": "b337deed-e685-4500-a0b0-1f478f132d30",
+    "transaction_id": "234f77c5-656b-439e-9dbb-5bd943d4a550",
+    "client_transaction_id": "cc9ef61e-566e-4be7-a699-4cd0aca2dfbf",
+    "transaction_item_id": "77ea77ec-a3c4-4ca1-830d-d7d6f408bc5b",
+    "child_workflow_execution_id": "efc2695c-25ed-3571-96ef-ff61a52b9e85",
+    "trxBatchStatus": "In Progress",
+    "trxStatus": "In progress",
+    "trxItemDetailStatus": "In progress",
+    "service_name": "SALARY_EFT_PAYMENTS",
+    "transaction_item_detail_id": "41217eac-8f6d-4be6-972d-cb26df0ca426",
+    "transaction_item_detail_run_status_name": "In progress",
+    "response_manager_code": null,
+    "response_manager_exception_type": null,
+    "response_manager_message": null,
+    "response_data": null,
+    "response_reference": "4250f912-8726-4fc4-9c72-ed1e1b84a978",
+    "sagrequestpayload": "{\n  \"transactionId\": \"4403c996-26ff-4185-a4ef-d19da98bbdf8\",\n  \"beneficiaryAccountNumber\": \"62006677069\",\n  \"branchCode\": \"250655\",\n  \"accountType\": \"2\",\n  \"serviceType\": \"EFTPAYMENT\",\n  \"transactionType\": \"P926\",\n  \"documentType\": \"EF\",\n  \"customerName\": \"john doe\",\n  \"napsBeneficiaryCode\": \"\",\n  \"globalRecipient\": \"\",\n  \"transactionAmount\": \"300\",\n  \"actionDate\": \"2026-02-10\",\n  \"reference1\": \"SREF000-23042025\",\n  \"reference2\": \"CREF000-23042025\",\n  \"reference3\": \"\",\n  \"bicCode\": \"\",\n  \"processingOption1\": \"I\",\n  \"processingOption2\": \"S\",\n  \"mandateReference\": \"\",\n  \"collectionReoccurence\": \"OOFF\",\n  \"contractReference\": \"Thato Auto\",\n  \"emailAddress\": \"Hyphen@RMB.com\",\n  \"cellphoneNumber\": \"+27721234567\"\n}",
+    "senderID": "23edaff2-c596-4052-bef2-f2164284849a",
+    "transactionIDSAGReqPayload": "4403c996-26ff-4185-a4ef-d19da98bbdf8",
+    "response_payload_data": "{\n  \"response\": {\n    \"isInfo\": {\n      \"senderMessageId\": \"f14faf10-ef79-4ce9-b7ad-d9fd3cf27845\",\n      \"serviceId\": \"FACS-SALARYDAY-TRANSACTION-01\",\n      \"responseId\": \"4250f912-8726-4fc4-9c72-ed1e1b84a978\",\n      \"isCorrelationId\": \"0a3754d5-8478-4d1b-bf15-a576b1eb9d77\"\n    },\n    \"responseHeader\": {\n      \"responseTimestamp\": \"2026-02-10 12:47:00.265\",\n      \"responseType\": \"ack\",\n      \"responseCode\": \"accepted\"\n    }\n  }\n}",
+    "response_type": "ack",
+    "workertransactionstatus": 1,
+    "sagTransresponsecode": "CREATED",
+    "sagTransresponse_description": "Transaction created",
+    "sagTranserrorcode": null,
+    "sagTranserror_description": null,
+    "callback_data": "{\n  \"isInfo\": {\n    \"senderMessageId\": \"f14faf10-ef79-4ce9-b7ad-d9fd3cf27845\",\n    \"serviceId\": \"FACS-SALARYDAY-TRANSACTION-01\",\n    \"responseId\": \"d42d4c8f-55c4-4f06-859d-e150c1036822\",\n    \"isCorrelationId\": \"0a3754d5-8478-4d1b-bf15-a576b1eb9d77\"\n  },\n  \"responseHeader\": {\n    \"totalCount\": 1,\n    \"responseTimestamp\": \"2026-02-10 12:47:03.311\",\n    \"clientIntegrationId\": \"HYT0002\",\n    \"clientProfile\": \"FACHYTQ1\",\n    \"responseType\": \"LOAD\",\n    \"responseCode\": \"PROCESSED\",\n    \"nativeMsgId\": \"f2fc35f8-b1e0-4ae9-b26a-09c0a66b6926\"\n  },\n  \"responseDetail\": {\n    \"transactions\": [\n      {\n        \"transactionId\": \"4403c996-26ff-4185-a4ef-d19da98bbdf8\",\n        \"serviceType\": \"EFTPAYMENT\",\n        \"transactionAmount\": \"300\",\n        \"effectiveDate\": \"2026-02-10\",\n        \"actionDate\": \"2026-02-10\",\n        \"nativeTransactionId\": \"P926 -EF-000000512-00000100\",\n        \"transactionResponse\": {\n          \"responseType\": \"CREATED\",\n          \"responseDescription\": \"Transaction created\"\n        },\n        \"transactionError\": {\n          \"errorCode\": \"\",\n          \"errorDescription\": \"\"\n        }\n      }\n    ]\n  }\n}"
+  }
+]
+Callback_data extracted fields: {
+  cbTransactionId: '4403c996-26ff-4185-a4ef-d19da98bbdf8',
+  cbNativeTransactionId: 'P926 -EF-000000512-00000100',
+  cbSenderMessageId: 'f14faf10-ef79-4ce9-b7ad-d9fd3cf27845'
+}
+Waiting for DB record... (1/5)
+DB Result validation (attempt 2): [
+  {
+    "workflow_execution_id": "b337deed-e685-4500-a0b0-1f478f132d30",
+    "transaction_id": "234f77c5-656b-439e-9dbb-5bd943d4a550",
+    "client_transaction_id": "cc9ef61e-566e-4be7-a699-4cd0aca2dfbf",
+    "transaction_item_id": "77ea77ec-a3c4-4ca1-830d-d7d6f408bc5b",
+    "child_workflow_execution_id": "efc2695c-25ed-3571-96ef-ff61a52b9e85",
+    "trxBatchStatus": "In Progress",
+    "trxStatus": "In progress",
+    "trxItemDetailStatus": "In progress",
+    "service_name": "SALARY_EFT_PAYMENTS",
+    "transaction_item_detail_id": "41217eac-8f6d-4be6-972d-cb26df0ca426",
+    "transaction_item_detail_run_status_name": "In progress",
+    "response_manager_code": null,
+    "response_manager_exception_type": null,
+    "response_manager_message": null,
+    "response_data": null,
+    "response_reference": "4250f912-8726-4fc4-9c72-ed1e1b84a978",
+    "sagrequestpayload": "{\n  \"transactionId\": \"4403c996-26ff-4185-a4ef-d19da98bbdf8\",\n  \"beneficiaryAccountNumber\": \"62006677069\",\n  \"branchCode\": \"250655\",\n  \"accountType\": \"2\",\n  \"serviceType\": \"EFTPAYMENT\",\n  \"transactionType\": \"P926\",\n  \"documentType\": \"EF\",\n  \"customerName\": \"john doe\",\n  \"napsBeneficiaryCode\": \"\",\n  \"globalRecipient\": \"\",\n  \"transactionAmount\": \"300\",\n  \"actionDate\": \"2026-02-10\",\n  \"reference1\": \"SREF000-23042025\",\n  \"reference2\": \"CREF000-23042025\",\n  \"reference3\": \"\",\n  \"bicCode\": \"\",\n  \"processingOption1\": \"I\",\n  \"processingOption2\": \"S\",\n  \"mandateReference\": \"\",\n  \"collectionReoccurence\": \"OOFF\",\n  \"contractReference\": \"Thato Auto\",\n  \"emailAddress\": \"Hyphen@RMB.com\",\n  \"cellphoneNumber\": \"+27721234567\"\n}",
+    "senderID": "23edaff2-c596-4052-bef2-f2164284849a",
+    "transactionIDSAGReqPayload": "4403c996-26ff-4185-a4ef-d19da98bbdf8",
+    "response_payload_data": "{\n  \"response\": {\n    \"isInfo\": {\n      \"senderMessageId\": \"f14faf10-ef79-4ce9-b7ad-d9fd3cf27845\",\n      \"serviceId\": \"FACS-SALARYDAY-TRANSACTION-01\",\n      \"responseId\": \"4250f912-8726-4fc4-9c72-ed1e1b84a978\",\n      \"isCorrelationId\": \"0a3754d5-8478-4d1b-bf15-a576b1eb9d77\"\n    },\n    \"responseHeader\": {\n      \"responseTimestamp\": \"2026-02-10 12:47:00.265\",\n      \"responseType\": \"ack\",\n      \"responseCode\": \"accepted\"\n    }\n  }\n}",
+    "response_type": "ack",
+    "workertransactionstatus": 1,
+    "sagTransresponsecode": "CREATED",
+    "sagTransresponse_description": "Transaction created",
+    "sagTranserrorcode": null,
+    "sagTranserror_description": null,
+    "callback_data": "{\n  \"isInfo\": {\n    \"senderMessageId\": \"f14faf10-ef79-4ce9-b7ad-d9fd3cf27845\",\n    \"serviceId\": \"FACS-SALARYDAY-TRANSACTION-01\",\n    \"responseId\": \"d42d4c8f-55c4-4f06-859d-e150c1036822\",\n    \"isCorrelationId\": \"0a3754d5-8478-4d1b-bf15-a576b1eb9d77\"\n  },\n  \"responseHeader\": {\n    \"totalCount\": 1,\n    \"responseTimestamp\": \"2026-02-10 12:47:03.311\",\n    \"clientIntegrationId\": \"HYT0002\",\n    \"clientProfile\": \"FACHYTQ1\",\n    \"responseType\": \"LOAD\",\n    \"responseCode\": \"PROCESSED\",\n    \"nativeMsgId\": \"f2fc35f8-b1e0-4ae9-b26a-09c0a66b6926\"\n  },\n  \"responseDetail\": {\n    \"transactions\": [\n      {\n        \"transactionId\": \"4403c996-26ff-4185-a4ef-d19da98bbdf8\",\n        \"serviceType\": \"EFTPAYMENT\",\n        \"transactionAmount\": \"300\",\n        \"effectiveDate\": \"2026-02-10\",\n        \"actionDate\": \"2026-02-10\",\n        \"nativeTransactionId\": \"P926 -EF-000000512-00000100\",\n        \"transactionResponse\": {\n          \"responseType\": \"CREATED\",\n          \"responseDescription\": \"Transaction created\"\n        },\n        \"transactionError\": {\n          \"errorCode\": \"\",\n          \"errorDescription\": \"\"\n        }\n      }\n    ]\n  }\n}"
+  }
+]
+DB Poll successful SAG (attempt 1): [
+  {
+    "workflow_execution_id": "b337deed-e685-4500-a0b0-1f478f132d30",
+    "transaction_id": "234f77c5-656b-439e-9dbb-5bd943d4a550",
+    "client_transaction_id": "cc9ef61e-566e-4be7-a699-4cd0aca2dfbf",
+    "transaction_item_id": "77ea77ec-a3c4-4ca1-830d-d7d6f408bc5b",
+    "child_workflow_execution_id": "efc2695c-25ed-3571-96ef-ff61a52b9e85",
+    "trxBatchStatus": "In Progress",
+    "trxStatus": "In progress",
+    "trxItemDetailStatus": "In progress",
+    "service_name": "SALARY_EFT_PAYMENTS",
+    "transaction_item_detail_id": "41217eac-8f6d-4be6-972d-cb26df0ca426",
+    "transaction_item_detail_run_status_name": "In progress",
+    "response_manager_code": null,
+    "response_manager_exception_type": null,
+    "response_manager_message": null,
+    "response_data": null,
+    "response_reference": "4250f912-8726-4fc4-9c72-ed1e1b84a978",
+    "sagrequestpayload": "{\n  \"transactionId\": \"4403c996-26ff-4185-a4ef-d19da98bbdf8\",\n  \"beneficiaryAccountNumber\": \"62006677069\",\n  \"branchCode\": \"250655\",\n  \"accountType\": \"2\",\n  \"serviceType\": \"EFTPAYMENT\",\n  \"transactionType\": \"P926\",\n  \"documentType\": \"EF\",\n  \"customerName\": \"john doe\",\n  \"napsBeneficiaryCode\": \"\",\n  \"globalRecipient\": \"\",\n  \"transactionAmount\": \"300\",\n  \"actionDate\": \"2026-02-10\",\n  \"reference1\": \"SREF000-23042025\",\n  \"reference2\": \"CREF000-23042025\",\n  \"reference3\": \"\",\n  \"bicCode\": \"\",\n  \"processingOption1\": \"I\",\n  \"processingOption2\": \"S\",\n  \"mandateReference\": \"\",\n  \"collectionReoccurence\": \"OOFF\",\n  \"contractReference\": \"Thato Auto\",\n  \"emailAddress\": \"Hyphen@RMB.com\",\n  \"cellphoneNumber\": \"+27721234567\"\n}",
+    "senderID": "23edaff2-c596-4052-bef2-f2164284849a",
+    "transactionIDSAGReqPayload": "4403c996-26ff-4185-a4ef-d19da98bbdf8",
+    "response_payload_data": "{\n  \"response\": {\n    \"isInfo\": {\n      \"senderMessageId\": \"f14faf10-ef79-4ce9-b7ad-d9fd3cf27845\",\n      \"serviceId\": \"FACS-SALARYDAY-TRANSACTION-01\",\n      \"responseId\": \"4250f912-8726-4fc4-9c72-ed1e1b84a978\",\n      \"isCorrelationId\": \"0a3754d5-8478-4d1b-bf15-a576b1eb9d77\"\n    },\n    \"responseHeader\": {\n      \"responseTimestamp\": \"2026-02-10 12:47:00.265\",\n      \"responseType\": \"ack\",\n      \"responseCode\": \"accepted\"\n    }\n  }\n}",
+    "response_type": "ack",
+    "workertransactionstatus": 1,
+    "sagTransresponsecode": "CREATED",
+    "sagTransresponse_description": "Transaction created",
+    "sagTranserrorcode": null,
+    "sagTranserror_description": null,
+    "callback_data": "{\n  \"isInfo\": {\n    \"senderMessageId\": \"f14faf10-ef79-4ce9-b7ad-d9fd3cf27845\",\n    \"serviceId\": \"FACS-SALARYDAY-TRANSACTION-01\",\n    \"responseId\": \"d42d4c8f-55c4-4f06-859d-e150c1036822\",\n    \"isCorrelationId\": \"0a3754d5-8478-4d1b-bf15-a576b1eb9d77\"\n  },\n  \"responseHeader\": {\n    \"totalCount\": 1,\n    \"responseTimestamp\": \"2026-02-10 12:47:03.311\",\n    \"clientIntegrationId\": \"HYT0002\",\n    \"clientProfile\": \"FACHYTQ1\",\n    \"responseType\": \"LOAD\",\n    \"responseCode\": \"PROCESSED\",\n    \"nativeMsgId\": \"f2fc35f8-b1e0-4ae9-b26a-09c0a66b6926\"\n  },\n  \"responseDetail\": {\n    \"transactions\": [\n      {\n        \"transactionId\": \"4403c996-26ff-4185-a4ef-d19da98bbdf8\",\n        \"serviceType\": \"EFTPAYMENT\",\n        \"transactionAmount\": \"300\",\n        \"effectiveDate\": \"2026-02-10\",\n        \"actionDate\": \"2026-02-10\",\n        \"nativeTransactionId\": \"P926 -EF-000000512-00000100\",\n        \"transactionResponse\": {\n          \"responseType\": \"CREATED\",\n          \"responseDescription\": \"Transaction created\"\n        },\n        \"transactionError\": {\n          \"errorCode\": \"\",\n          \"errorDescription\": \"\"\n        }\n      }\n    ]\n  }\n}"
+  }
+]
+Callback_data extracted fields: {
+  cbTransactionId: '4403c996-26ff-4185-a4ef-d19da98bbdf8',
+  cbNativeTransactionId: 'P926 -EF-000000512-00000100',
+  cbSenderMessageId: 'f14faf10-ef79-4ce9-b7ad-d9fd3cf27845'
+}
+Waiting for DB record... (2/5)
+DB Result validation (attempt 3): [
+  {
+    "workflow_execution_id": "b337deed-e685-4500-a0b0-1f478f132d30",
+    "transaction_id": "234f77c5-656b-439e-9dbb-5bd943d4a550",
+    "client_transaction_id": "cc9ef61e-566e-4be7-a699-4cd0aca2dfbf",
+    "transaction_item_id": "77ea77ec-a3c4-4ca1-830d-d7d6f408bc5b",
+    "child_workflow_execution_id": "efc2695c-25ed-3571-96ef-ff61a52b9e85",
+    "trxBatchStatus": "In Progress",
+    "trxStatus": "In progress",
+    "trxItemDetailStatus": "In progress",
+    "service_name": "SALARY_EFT_PAYMENTS",
+    "transaction_item_detail_id": "41217eac-8f6d-4be6-972d-cb26df0ca426",
+    "transaction_item_detail_run_status_name": "In progress",
+    "response_manager_code": null,
+    "response_manager_exception_type": null,
+    "response_manager_message": null,
+    "response_data": null,
+    "response_reference": "4250f912-8726-4fc4-9c72-ed1e1b84a978",
+    "sagrequestpayload": "{\n  \"transactionId\": \"4403c996-26ff-4185-a4ef-d19da98bbdf8\",\n  \"beneficiaryAccountNumber\": \"62006677069\",\n  \"branchCode\": \"250655\",\n  \"accountType\": \"2\",\n  \"serviceType\": \"EFTPAYMENT\",\n  \"transactionType\": \"P926\",\n  \"documentType\": \"EF\",\n  \"customerName\": \"john doe\",\n  \"napsBeneficiaryCode\": \"\",\n  \"globalRecipient\": \"\",\n  \"transactionAmount\": \"300\",\n  \"actionDate\": \"2026-02-10\",\n  \"reference1\": \"SREF000-23042025\",\n  \"reference2\": \"CREF000-23042025\",\n  \"reference3\": \"\",\n  \"bicCode\": \"\",\n  \"processingOption1\": \"I\",\n  \"processingOption2\": \"S\",\n  \"mandateReference\": \"\",\n  \"collectionReoccurence\": \"OOFF\",\n  \"contractReference\": \"Thato Auto\",\n  \"emailAddress\": \"Hyphen@RMB.com\",\n  \"cellphoneNumber\": \"+27721234567\"\n}",
+    "senderID": "23edaff2-c596-4052-bef2-f2164284849a",
+    "transactionIDSAGReqPayload": "4403c996-26ff-4185-a4ef-d19da98bbdf8",
+    "response_payload_data": "{\n  \"response\": {\n    \"isInfo\": {\n      \"senderMessageId\": \"f14faf10-ef79-4ce9-b7ad-d9fd3cf27845\",\n      \"serviceId\": \"FACS-SALARYDAY-TRANSACTION-01\",\n      \"responseId\": \"4250f912-8726-4fc4-9c72-ed1e1b84a978\",\n      \"isCorrelationId\": \"0a3754d5-8478-4d1b-bf15-a576b1eb9d77\"\n    },\n    \"responseHeader\": {\n      \"responseTimestamp\": \"2026-02-10 12:47:00.265\",\n      \"responseType\": \"ack\",\n      \"responseCode\": \"accepted\"\n    }\n  }\n}",
+    "response_type": "ack",
+    "workertransactionstatus": 1,
+    "sagTransresponsecode": "CREATED",
+    "sagTransresponse_description": "Transaction created",
+    "sagTranserrorcode": null,
+    "sagTranserror_description": null,
+    "callback_data": "{\n  \"isInfo\": {\n    \"senderMessageId\": \"f14faf10-ef79-4ce9-b7ad-d9fd3cf27845\",\n    \"serviceId\": \"FACS-SALARYDAY-TRANSACTION-01\",\n    \"responseId\": \"d42d4c8f-55c4-4f06-859d-e150c1036822\",\n    \"isCorrelationId\": \"0a3754d5-8478-4d1b-bf15-a576b1eb9d77\"\n  },\n  \"responseHeader\": {\n    \"totalCount\": 1,\n    \"responseTimestamp\": \"2026-02-10 12:47:03.311\",\n    \"clientIntegrationId\": \"HYT0002\",\n    \"clientProfile\": \"FACHYTQ1\",\n    \"responseType\": \"LOAD\",\n    \"responseCode\": \"PROCESSED\",\n    \"nativeMsgId\": \"f2fc35f8-b1e0-4ae9-b26a-09c0a66b6926\"\n  },\n  \"responseDetail\": {\n    \"transactions\": [\n      {\n        \"transactionId\": \"4403c996-26ff-4185-a4ef-d19da98bbdf8\",\n        \"serviceType\": \"EFTPAYMENT\",\n        \"transactionAmount\": \"300\",\n        \"effectiveDate\": \"2026-02-10\",\n        \"actionDate\": \"2026-02-10\",\n        \"nativeTransactionId\": \"P926 -EF-000000512-00000100\",\n        \"transactionResponse\": {\n          \"responseType\": \"CREATED\",\n          \"responseDescription\": \"Transaction created\"\n        },\n        \"transactionError\": {\n          \"errorCode\": \"\",\n          \"errorDescription\": \"\"\n        }\n      }\n    ]\n  }\n}"
+  }
+]
+DB Poll successful SAG (attempt 1): [
+  {
+    "workflow_execution_id": "b337deed-e685-4500-a0b0-1f478f132d30",
+    "transaction_id": "234f77c5-656b-439e-9dbb-5bd943d4a550",
+    "client_transaction_id": "cc9ef61e-566e-4be7-a699-4cd0aca2dfbf",
+    "transaction_item_id": "77ea77ec-a3c4-4ca1-830d-d7d6f408bc5b",
+    "child_workflow_execution_id": "efc2695c-25ed-3571-96ef-ff61a52b9e85",
+    "trxBatchStatus": "In Progress",
+    "trxStatus": "In progress",
+    "trxItemDetailStatus": "In progress",
+    "service_name": "SALARY_EFT_PAYMENTS",
+    "transaction_item_detail_id": "41217eac-8f6d-4be6-972d-cb26df0ca426",
+    "transaction_item_detail_run_status_name": "In progress",
+    "response_manager_code": null,
+    "response_manager_exception_type": null,
+    "response_manager_message": null,
+    "response_data": null,
+    "response_reference": "4250f912-8726-4fc4-9c72-ed1e1b84a978",
+    "sagrequestpayload": "{\n  \"transactionId\": \"4403c996-26ff-4185-a4ef-d19da98bbdf8\",\n  \"beneficiaryAccountNumber\": \"62006677069\",\n  \"branchCode\": \"250655\",\n  \"accountType\": \"2\",\n  \"serviceType\": \"EFTPAYMENT\",\n  \"transactionType\": \"P926\",\n  \"documentType\": \"EF\",\n  \"customerName\": \"john doe\",\n  \"napsBeneficiaryCode\": \"\",\n  \"globalRecipient\": \"\",\n  \"transactionAmount\": \"300\",\n  \"actionDate\": \"2026-02-10\",\n  \"reference1\": \"SREF000-23042025\",\n  \"reference2\": \"CREF000-23042025\",\n  \"reference3\": \"\",\n  \"bicCode\": \"\",\n  \"processingOption1\": \"I\",\n  \"processingOption2\": \"S\",\n  \"mandateReference\": \"\",\n  \"collectionReoccurence\": \"OOFF\",\n  \"contractReference\": \"Thato Auto\",\n  \"emailAddress\": \"Hyphen@RMB.com\",\n  \"cellphoneNumber\": \"+27721234567\"\n}",
+    "senderID": "23edaff2-c596-4052-bef2-f2164284849a",
+    "transactionIDSAGReqPayload": "4403c996-26ff-4185-a4ef-d19da98bbdf8",
+    "response_payload_data": "{\n  \"response\": {\n    \"isInfo\": {\n      \"senderMessageId\": \"f14faf10-ef79-4ce9-b7ad-d9fd3cf27845\",\n      \"serviceId\": \"FACS-SALARYDAY-TRANSACTION-01\",\n      \"responseId\": \"4250f912-8726-4fc4-9c72-ed1e1b84a978\",\n      \"isCorrelationId\": \"0a3754d5-8478-4d1b-bf15-a576b1eb9d77\"\n    },\n    \"responseHeader\": {\n      \"responseTimestamp\": \"2026-02-10 12:47:00.265\",\n      \"responseType\": \"ack\",\n      \"responseCode\": \"accepted\"\n    }\n  }\n}",
+    "response_type": "ack",
+    "workertransactionstatus": 1,
+    "sagTransresponsecode": "CREATED",
+    "sagTransresponse_description": "Transaction created",
+    "sagTranserrorcode": null,
+    "sagTranserror_description": null,
+    "callback_data": "{\n  \"isInfo\": {\n    \"senderMessageId\": \"f14faf10-ef79-4ce9-b7ad-d9fd3cf27845\",\n    \"serviceId\": \"FACS-SALARYDAY-TRANSACTION-01\",\n    \"responseId\": \"d42d4c8f-55c4-4f06-859d-e150c1036822\",\n    \"isCorrelationId\": \"0a3754d5-8478-4d1b-bf15-a576b1eb9d77\"\n  },\n  \"responseHeader\": {\n    \"totalCount\": 1,\n    \"responseTimestamp\": \"2026-02-10 12:47:03.311\",\n    \"clientIntegrationId\": \"HYT0002\",\n    \"clientProfile\": \"FACHYTQ1\",\n    \"responseType\": \"LOAD\",\n    \"responseCode\": \"PROCESSED\",\n    \"nativeMsgId\": \"f2fc35f8-b1e0-4ae9-b26a-09c0a66b6926\"\n  },\n  \"responseDetail\": {\n    \"transactions\": [\n      {\n        \"transactionId\": \"4403c996-26ff-4185-a4ef-d19da98bbdf8\",\n        \"serviceType\": \"EFTPAYMENT\",\n        \"transactionAmount\": \"300\",\n        \"effectiveDate\": \"2026-02-10\",\n        \"actionDate\": \"2026-02-10\",\n        \"nativeTransactionId\": \"P926 -EF-000000512-00000100\",\n        \"transactionResponse\": {\n          \"responseType\": \"CREATED\",\n          \"responseDescription\": \"Transaction created\"\n        },\n        \"transactionError\": {\n          \"errorCode\": \"\",\n          \"errorDescription\": \"\"\n        }\n      }\n    ]\n  }\n}"
+  }
+]
+Callback_data extracted fields: {
+  cbTransactionId: '4403c996-26ff-4185-a4ef-d19da98bbdf8',
+  cbNativeTransactionId: 'P926 -EF-000000512-00000100',
+  cbSenderMessageId: 'f14faf10-ef79-4ce9-b7ad-d9fd3cf27845'
+}
+Waiting for DB record... (3/5)
+DB Result validation (attempt 4): [
+  {
+    "workflow_execution_id": "b337deed-e685-4500-a0b0-1f478f132d30",
+    "transaction_id": "234f77c5-656b-439e-9dbb-5bd943d4a550",
+    "client_transaction_id": "cc9ef61e-566e-4be7-a699-4cd0aca2dfbf",
+    "transaction_item_id": "77ea77ec-a3c4-4ca1-830d-d7d6f408bc5b",
+    "child_workflow_execution_id": "efc2695c-25ed-3571-96ef-ff61a52b9e85",
+    "trxBatchStatus": "In Progress",
+    "trxStatus": "In progress",
+    "trxItemDetailStatus": "In progress",
+    "service_name": "SALARY_EFT_PAYMENTS",
+    "transaction_item_detail_id": "41217eac-8f6d-4be6-972d-cb26df0ca426",
+    "transaction_item_detail_run_status_name": "In progress",
+    "response_manager_code": null,
+    "response_manager_exception_type": null,
+    "response_manager_message": null,
+    "response_data": null,
+    "response_reference": "4250f912-8726-4fc4-9c72-ed1e1b84a978",
+    "sagrequestpayload": "{\n  \"transactionId\": \"4403c996-26ff-4185-a4ef-d19da98bbdf8\",\n  \"beneficiaryAccountNumber\": \"62006677069\",\n  \"branchCode\": \"250655\",\n  \"accountType\": \"2\",\n  \"serviceType\": \"EFTPAYMENT\",\n  \"transactionType\": \"P926\",\n  \"documentType\": \"EF\",\n  \"customerName\": \"john doe\",\n  \"napsBeneficiaryCode\": \"\",\n  \"globalRecipient\": \"\",\n  \"transactionAmount\": \"300\",\n  \"actionDate\": \"2026-02-10\",\n  \"reference1\": \"SREF000-23042025\",\n  \"reference2\": \"CREF000-23042025\",\n  \"reference3\": \"\",\n  \"bicCode\": \"\",\n  \"processingOption1\": \"I\",\n  \"processingOption2\": \"S\",\n  \"mandateReference\": \"\",\n  \"collectionReoccurence\": \"OOFF\",\n  \"contractReference\": \"Thato Auto\",\n  \"emailAddress\": \"Hyphen@RMB.com\",\n  \"cellphoneNumber\": \"+27721234567\"\n}",
+    "senderID": "23edaff2-c596-4052-bef2-f2164284849a",
+    "transactionIDSAGReqPayload": "4403c996-26ff-4185-a4ef-d19da98bbdf8",
+    "response_payload_data": "{\n  \"response\": {\n    \"isInfo\": {\n      \"senderMessageId\": \"f14faf10-ef79-4ce9-b7ad-d9fd3cf27845\",\n      \"serviceId\": \"FACS-SALARYDAY-TRANSACTION-01\",\n      \"responseId\": \"4250f912-8726-4fc4-9c72-ed1e1b84a978\",\n      \"isCorrelationId\": \"0a3754d5-8478-4d1b-bf15-a576b1eb9d77\"\n    },\n    \"responseHeader\": {\n      \"responseTimestamp\": \"2026-02-10 12:47:00.265\",\n      \"responseType\": \"ack\",\n      \"responseCode\": \"accepted\"\n    }\n  }\n}",
+    "response_type": "ack",
+    "workertransactionstatus": 1,
+    "sagTransresponsecode": "CREATED",
+    "sagTransresponse_description": "Transaction created",
+    "sagTranserrorcode": null,
+    "sagTranserror_description": null,
+    "callback_data": "{\n  \"isInfo\": {\n    \"senderMessageId\": \"f14faf10-ef79-4ce9-b7ad-d9fd3cf27845\",\n    \"serviceId\": \"FACS-SALARYDAY-TRANSACTION-01\",\n    \"responseId\": \"d42d4c8f-55c4-4f06-859d-e150c1036822\",\n    \"isCorrelationId\": \"0a3754d5-8478-4d1b-bf15-a576b1eb9d77\"\n  },\n  \"responseHeader\": {\n    \"totalCount\": 1,\n    \"responseTimestamp\": \"2026-02-10 12:47:03.311\",\n    \"clientIntegrationId\": \"HYT0002\",\n    \"clientProfile\": \"FACHYTQ1\",\n    \"responseType\": \"LOAD\",\n    \"responseCode\": \"PROCESSED\",\n    \"nativeMsgId\": \"f2fc35f8-b1e0-4ae9-b26a-09c0a66b6926\"\n  },\n  \"responseDetail\": {\n    \"transactions\": [\n      {\n        \"transactionId\": \"4403c996-26ff-4185-a4ef-d19da98bbdf8\",\n        \"serviceType\": \"EFTPAYMENT\",\n        \"transactionAmount\": \"300\",\n        \"effectiveDate\": \"2026-02-10\",\n        \"actionDate\": \"2026-02-10\",\n        \"nativeTransactionId\": \"P926 -EF-000000512-00000100\",\n        \"transactionResponse\": {\n          \"responseType\": \"CREATED\",\n          \"responseDescription\": \"Transaction created\"\n        },\n        \"transactionError\": {\n          \"errorCode\": \"\",\n          \"errorDescription\": \"\"\n        }\n      }\n    ]\n  }\n}"
+  }
+]
+DB Poll successful SAG (attempt 1): [
+  {
+    "workflow_execution_id": "b337deed-e685-4500-a0b0-1f478f132d30",
+    "transaction_id": "234f77c5-656b-439e-9dbb-5bd943d4a550",
+    "client_transaction_id": "cc9ef61e-566e-4be7-a699-4cd0aca2dfbf",
+    "transaction_item_id": "77ea77ec-a3c4-4ca1-830d-d7d6f408bc5b",
+    "child_workflow_execution_id": "efc2695c-25ed-3571-96ef-ff61a52b9e85",
+    "trxBatchStatus": "In Progress",
+    "trxStatus": "In progress",
+    "trxItemDetailStatus": "In progress",
+    "service_name": "SALARY_EFT_PAYMENTS",
+    "transaction_item_detail_id": "41217eac-8f6d-4be6-972d-cb26df0ca426",
+    "transaction_item_detail_run_status_name": "In progress",
+    "response_manager_code": null,
+    "response_manager_exception_type": null,
+    "response_manager_message": null,
+    "response_data": null,
+    "response_reference": "4250f912-8726-4fc4-9c72-ed1e1b84a978",
+    "sagrequestpayload": "{\n  \"transactionId\": \"4403c996-26ff-4185-a4ef-d19da98bbdf8\",\n  \"beneficiaryAccountNumber\": \"62006677069\",\n  \"branchCode\": \"250655\",\n  \"accountType\": \"2\",\n  \"serviceType\": \"EFTPAYMENT\",\n  \"transactionType\": \"P926\",\n  \"documentType\": \"EF\",\n  \"customerName\": \"john doe\",\n  \"napsBeneficiaryCode\": \"\",\n  \"globalRecipient\": \"\",\n  \"transactionAmount\": \"300\",\n  \"actionDate\": \"2026-02-10\",\n  \"reference1\": \"SREF000-23042025\",\n  \"reference2\": \"CREF000-23042025\",\n  \"reference3\": \"\",\n  \"bicCode\": \"\",\n  \"processingOption1\": \"I\",\n  \"processingOption2\": \"S\",\n  \"mandateReference\": \"\",\n  \"collectionReoccurence\": \"OOFF\",\n  \"contractReference\": \"Thato Auto\",\n  \"emailAddress\": \"Hyphen@RMB.com\",\n  \"cellphoneNumber\": \"+27721234567\"\n}",
+    "senderID": "23edaff2-c596-4052-bef2-f2164284849a",
+    "transactionIDSAGReqPayload": "4403c996-26ff-4185-a4ef-d19da98bbdf8",
+    "response_payload_data": "{\n  \"response\": {\n    \"isInfo\": {\n      \"senderMessageId\": \"f14faf10-ef79-4ce9-b7ad-d9fd3cf27845\",\n      \"serviceId\": \"FACS-SALARYDAY-TRANSACTION-01\",\n      \"responseId\": \"4250f912-8726-4fc4-9c72-ed1e1b84a978\",\n      \"isCorrelationId\": \"0a3754d5-8478-4d1b-bf15-a576b1eb9d77\"\n    },\n    \"responseHeader\": {\n      \"responseTimestamp\": \"2026-02-10 12:47:00.265\",\n      \"responseType\": \"ack\",\n      \"responseCode\": \"accepted\"\n    }\n  }\n}",
+    "response_type": "ack",
+    "workertransactionstatus": 1,
+    "sagTransresponsecode": "CREATED",
+    "sagTransresponse_description": "Transaction created",
+    "sagTranserrorcode": null,
+    "sagTranserror_description": null,
+    "callback_data": "{\n  \"isInfo\": {\n    \"senderMessageId\": \"f14faf10-ef79-4ce9-b7ad-d9fd3cf27845\",\n    \"serviceId\": \"FACS-SALARYDAY-TRANSACTION-01\",\n    \"responseId\": \"d42d4c8f-55c4-4f06-859d-e150c1036822\",\n    \"isCorrelationId\": \"0a3754d5-8478-4d1b-bf15-a576b1eb9d77\"\n  },\n  \"responseHeader\": {\n    \"totalCount\": 1,\n    \"responseTimestamp\": \"2026-02-10 12:47:03.311\",\n    \"clientIntegrationId\": \"HYT0002\",\n    \"clientProfile\": \"FACHYTQ1\",\n    \"responseType\": \"LOAD\",\n    \"responseCode\": \"PROCESSED\",\n    \"nativeMsgId\": \"f2fc35f8-b1e0-4ae9-b26a-09c0a66b6926\"\n  },\n  \"responseDetail\": {\n    \"transactions\": [\n      {\n        \"transactionId\": \"4403c996-26ff-4185-a4ef-d19da98bbdf8\",\n        \"serviceType\": \"EFTPAYMENT\",\n        \"transactionAmount\": \"300\",\n        \"effectiveDate\": \"2026-02-10\",\n        \"actionDate\": \"2026-02-10\",\n        \"nativeTransactionId\": \"P926 -EF-000000512-00000100\",\n        \"transactionResponse\": {\n          \"responseType\": \"CREATED\",\n          \"responseDescription\": \"Transaction created\"\n        },\n        \"transactionError\": {\n          \"errorCode\": \"\",\n          \"errorDescription\": \"\"\n        }\n      }\n    ]\n  }\n}"
+  }
+]
+Callback_data extracted fields: {
+  cbTransactionId: '4403c996-26ff-4185-a4ef-d19da98bbdf8',
+  cbNativeTransactionId: 'P926 -EF-000000512-00000100',
+  cbSenderMessageId: 'f14faf10-ef79-4ce9-b7ad-d9fd3cf27845'
+}
+Waiting for DB record... (4/5)
+DB Result validation (attempt 5): [
+  {
+    "workflow_execution_id": "b337deed-e685-4500-a0b0-1f478f132d30",
+    "transaction_id": "234f77c5-656b-439e-9dbb-5bd943d4a550",
+    "client_transaction_id": "cc9ef61e-566e-4be7-a699-4cd0aca2dfbf",
+    "transaction_item_id": "77ea77ec-a3c4-4ca1-830d-d7d6f408bc5b",
+    "child_workflow_execution_id": "efc2695c-25ed-3571-96ef-ff61a52b9e85",
+    "trxBatchStatus": "In Progress",
+    "trxStatus": "In progress",
+    "trxItemDetailStatus": "In progress",
+    "service_name": "SALARY_EFT_PAYMENTS",
+    "transaction_item_detail_id": "41217eac-8f6d-4be6-972d-cb26df0ca426",
+    "transaction_item_detail_run_status_name": "In progress",
+    "response_manager_code": null,
+    "response_manager_exception_type": null,
+    "response_manager_message": null,
+    "response_data": null,
+    "response_reference": "4250f912-8726-4fc4-9c72-ed1e1b84a978",
+    "sagrequestpayload": "{\n  \"transactionId\": \"4403c996-26ff-4185-a4ef-d19da98bbdf8\",\n  \"beneficiaryAccountNumber\": \"62006677069\",\n  \"branchCode\": \"250655\",\n  \"accountType\": \"2\",\n  \"serviceType\": \"EFTPAYMENT\",\n  \"transactionType\": \"P926\",\n  \"documentType\": \"EF\",\n  \"customerName\": \"john doe\",\n  \"napsBeneficiaryCode\": \"\",\n  \"globalRecipient\": \"\",\n  \"transactionAmount\": \"300\",\n  \"actionDate\": \"2026-02-10\",\n  \"reference1\": \"SREF000-23042025\",\n  \"reference2\": \"CREF000-23042025\",\n  \"reference3\": \"\",\n  \"bicCode\": \"\",\n  \"processingOption1\": \"I\",\n  \"processingOption2\": \"S\",\n  \"mandateReference\": \"\",\n  \"collectionReoccurence\": \"OOFF\",\n  \"contractReference\": \"Thato Auto\",\n  \"emailAddress\": \"Hyphen@RMB.com\",\n  \"cellphoneNumber\": \"+27721234567\"\n}",
+    "senderID": "23edaff2-c596-4052-bef2-f2164284849a",
+    "transactionIDSAGReqPayload": "4403c996-26ff-4185-a4ef-d19da98bbdf8",
+    "response_payload_data": "{\n  \"response\": {\n    \"isInfo\": {\n      \"senderMessageId\": \"f14faf10-ef79-4ce9-b7ad-d9fd3cf27845\",\n      \"serviceId\": \"FACS-SALARYDAY-TRANSACTION-01\",\n      \"responseId\": \"4250f912-8726-4fc4-9c72-ed1e1b84a978\",\n      \"isCorrelationId\": \"0a3754d5-8478-4d1b-bf15-a576b1eb9d77\"\n    },\n    \"responseHeader\": {\n      \"responseTimestamp\": \"2026-02-10 12:47:00.265\",\n      \"responseType\": \"ack\",\n      \"responseCode\": \"accepted\"\n    }\n  }\n}",
+    "response_type": "ack",
+    "workertransactionstatus": 1,
+    "sagTransresponsecode": "CREATED",
+    "sagTransresponse_description": "Transaction created",
+    "sagTranserrorcode": null,
+    "sagTranserror_description": null,
+    "callback_data": "{\n  \"isInfo\": {\n    \"senderMessageId\": \"f14faf10-ef79-4ce9-b7ad-d9fd3cf27845\",\n    \"serviceId\": \"FACS-SALARYDAY-TRANSACTION-01\",\n    \"responseId\": \"d42d4c8f-55c4-4f06-859d-e150c1036822\",\n    \"isCorrelationId\": \"0a3754d5-8478-4d1b-bf15-a576b1eb9d77\"\n  },\n  \"responseHeader\": {\n    \"totalCount\": 1,\n    \"responseTimestamp\": \"2026-02-10 12:47:03.311\",\n    \"clientIntegrationId\": \"HYT0002\",\n    \"clientProfile\": \"FACHYTQ1\",\n    \"responseType\": \"LOAD\",\n    \"responseCode\": \"PROCESSED\",\n    \"nativeMsgId\": \"f2fc35f8-b1e0-4ae9-b26a-09c0a66b6926\"\n  },\n  \"responseDetail\": {\n    \"transactions\": [\n      {\n        \"transactionId\": \"4403c996-26ff-4185-a4ef-d19da98bbdf8\",\n        \"serviceType\": \"EFTPAYMENT\",\n        \"transactionAmount\": \"300\",\n        \"effectiveDate\": \"2026-02-10\",\n        \"actionDate\": \"2026-02-10\",\n        \"nativeTransactionId\": \"P926 -EF-000000512-00000100\",\n        \"transactionResponse\": {\n          \"responseType\": \"CREATED\",\n          \"responseDescription\": \"Transaction created\"\n        },\n        \"transactionError\": {\n          \"errorCode\": \"\",\n          \"errorDescription\": \"\"\n        }\n      }\n    ]\n  }\n}"
+  }
+]
+DB Poll successful SAG (attempt 1): [
+  {
+    "workflow_execution_id": "b337deed-e685-4500-a0b0-1f478f132d30",
+    "transaction_id": "234f77c5-656b-439e-9dbb-5bd943d4a550",
+    "client_transaction_id": "cc9ef61e-566e-4be7-a699-4cd0aca2dfbf",
+    "transaction_item_id": "77ea77ec-a3c4-4ca1-830d-d7d6f408bc5b",
+    "child_workflow_execution_id": "efc2695c-25ed-3571-96ef-ff61a52b9e85",
+    "trxBatchStatus": "In Progress",
+    "trxStatus": "In progress",
+    "trxItemDetailStatus": "In progress",
+    "service_name": "SALARY_EFT_PAYMENTS",
+    "transaction_item_detail_id": "41217eac-8f6d-4be6-972d-cb26df0ca426",
+    "transaction_item_detail_run_status_name": "In progress",
+    "response_manager_code": null,
+    "response_manager_exception_type": null,
+    "response_manager_message": null,
+    "response_data": null,
+    "response_reference": "4250f912-8726-4fc4-9c72-ed1e1b84a978",
+    "sagrequestpayload": "{\n  \"transactionId\": \"4403c996-26ff-4185-a4ef-d19da98bbdf8\",\n  \"beneficiaryAccountNumber\": \"62006677069\",\n  \"branchCode\": \"250655\",\n  \"accountType\": \"2\",\n  \"serviceType\": \"EFTPAYMENT\",\n  \"transactionType\": \"P926\",\n  \"documentType\": \"EF\",\n  \"customerName\": \"john doe\",\n  \"napsBeneficiaryCode\": \"\",\n  \"globalRecipient\": \"\",\n  \"transactionAmount\": \"300\",\n  \"actionDate\": \"2026-02-10\",\n  \"reference1\": \"SREF000-23042025\",\n  \"reference2\": \"CREF000-23042025\",\n  \"reference3\": \"\",\n  \"bicCode\": \"\",\n  \"processingOption1\": \"I\",\n  \"processingOption2\": \"S\",\n  \"mandateReference\": \"\",\n  \"collectionReoccurence\": \"OOFF\",\n  \"contractReference\": \"Thato Auto\",\n  \"emailAddress\": \"Hyphen@RMB.com\",\n  \"cellphoneNumber\": \"+27721234567\"\n}",
+    "senderID": "23edaff2-c596-4052-bef2-f2164284849a",
+    "transactionIDSAGReqPayload": "4403c996-26ff-4185-a4ef-d19da98bbdf8",
+    "response_payload_data": "{\n  \"response\": {\n    \"isInfo\": {\n      \"senderMessageId\": \"f14faf10-ef79-4ce9-b7ad-d9fd3cf27845\",\n      \"serviceId\": \"FACS-SALARYDAY-TRANSACTION-01\",\n      \"responseId\": \"4250f912-8726-4fc4-9c72-ed1e1b84a978\",\n      \"isCorrelationId\": \"0a3754d5-8478-4d1b-bf15-a576b1eb9d77\"\n    },\n    \"responseHeader\": {\n      \"responseTimestamp\": \"2026-02-10 12:47:00.265\",\n      \"responseType\": \"ack\",\n      \"responseCode\": \"accepted\"\n    }\n  }\n}",
+    "response_type": "ack",
+    "workertransactionstatus": 1,
+    "sagTransresponsecode": "CREATED",
+    "sagTransresponse_description": "Transaction created",
+    "sagTranserrorcode": null,
+    "sagTranserror_description": null,
+    "callback_data": "{\n  \"isInfo\": {\n    \"senderMessageId\": \"f14faf10-ef79-4ce9-b7ad-d9fd3cf27845\",\n    \"serviceId\": \"FACS-SALARYDAY-TRANSACTION-01\",\n    \"responseId\": \"d42d4c8f-55c4-4f06-859d-e150c1036822\",\n    \"isCorrelationId\": \"0a3754d5-8478-4d1b-bf15-a576b1eb9d77\"\n  },\n  \"responseHeader\": {\n    \"totalCount\": 1,\n    \"responseTimestamp\": \"2026-02-10 12:47:03.311\",\n    \"clientIntegrationId\": \"HYT0002\",\n    \"clientProfile\": \"FACHYTQ1\",\n    \"responseType\": \"LOAD\",\n    \"responseCode\": \"PROCESSED\",\n    \"nativeMsgId\": \"f2fc35f8-b1e0-4ae9-b26a-09c0a66b6926\"\n  },\n  \"responseDetail\": {\n    \"transactions\": [\n      {\n        \"transactionId\": \"4403c996-26ff-4185-a4ef-d19da98bbdf8\",\n        \"serviceType\": \"EFTPAYMENT\",\n        \"transactionAmount\": \"300\",\n        \"effectiveDate\": \"2026-02-10\",\n        \"actionDate\": \"2026-02-10\",\n        \"nativeTransactionId\": \"P926 -EF-000000512-00000100\",\n        \"transactionResponse\": {\n          \"responseType\": \"CREATED\",\n          \"responseDescription\": \"Transaction created\"\n        },\n        \"transactionError\": {\n          \"errorCode\": \"\",\n          \"errorDescription\": \"\"\n        }\n      }\n    ]\n  }\n}"
+  }
+]
+Callback_data extracted fields: {
+  cbTransactionId: '4403c996-26ff-4185-a4ef-d19da98bbdf8',
+  cbNativeTransactionId: 'P926 -EF-000000512-00000100',
+  cbSenderMessageId: 'f14faf10-ef79-4ce9-b7ad-d9fd3cf27845'
+}
+Waiting for DB record... (5/5)
+DB Result validation (attempt 6): [
+  {
+    "workflow_execution_id": "b337deed-e685-4500-a0b0-1f478f132d30",
+    "transaction_id": "234f77c5-656b-439e-9dbb-5bd943d4a550",
+    "client_transaction_id": "cc9ef61e-566e-4be7-a699-4cd0aca2dfbf",
+    "transaction_item_id": "77ea77ec-a3c4-4ca1-830d-d7d6f408bc5b",
+    "child_workflow_execution_id": "efc2695c-25ed-3571-96ef-ff61a52b9e85",
+    "trxBatchStatus": "In Progress",
+    "trxStatus": "In progress",
+    "trxItemDetailStatus": "In progress",
+    "service_name": "SALARY_EFT_PAYMENTS",
+    "transaction_item_detail_id": "41217eac-8f6d-4be6-972d-cb26df0ca426",
+    "transaction_item_detail_run_status_name": "In progress",
+    "response_manager_code": null,
+    "response_manager_exception_type": null,
+    "response_manager_message": null,
+    "response_data": null,
+    "response_reference": "4250f912-8726-4fc4-9c72-ed1e1b84a978",
+    "sagrequestpayload": "{\n  \"transactionId\": \"4403c996-26ff-4185-a4ef-d19da98bbdf8\",\n  \"beneficiaryAccountNumber\": \"62006677069\",\n  \"branchCode\": \"250655\",\n  \"accountType\": \"2\",\n  \"serviceType\": \"EFTPAYMENT\",\n  \"transactionType\": \"P926\",\n  \"documentType\": \"EF\",\n  \"customerName\": \"john doe\",\n  \"napsBeneficiaryCode\": \"\",\n  \"globalRecipient\": \"\",\n  \"transactionAmount\": \"300\",\n  \"actionDate\": \"2026-02-10\",\n  \"reference1\": \"SREF000-23042025\",\n  \"reference2\": \"CREF000-23042025\",\n  \"reference3\": \"\",\n  \"bicCode\": \"\",\n  \"processingOption1\": \"I\",\n  \"processingOption2\": \"S\",\n  \"mandateReference\": \"\",\n  \"collectionReoccurence\": \"OOFF\",\n  \"contractReference\": \"Thato Auto\",\n  \"emailAddress\": \"Hyphen@RMB.com\",\n  \"cellphoneNumber\": \"+27721234567\"\n}",
+    "senderID": "23edaff2-c596-4052-bef2-f2164284849a",
+    "transactionIDSAGReqPayload": "4403c996-26ff-4185-a4ef-d19da98bbdf8",
+    "response_payload_data": "{\n  \"response\": {\n    \"isInfo\": {\n      \"senderMessageId\": \"f14faf10-ef79-4ce9-b7ad-d9fd3cf27845\",\n      \"serviceId\": \"FACS-SALARYDAY-TRANSACTION-01\",\n      \"responseId\": \"4250f912-8726-4fc4-9c72-ed1e1b84a978\",\n      \"isCorrelationId\": \"0a3754d5-8478-4d1b-bf15-a576b1eb9d77\"\n    },\n    \"responseHeader\": {\n      \"responseTimestamp\": \"2026-02-10 12:47:00.265\",\n      \"responseType\": \"ack\",\n      \"responseCode\": \"accepted\"\n    }\n  }\n}",
+    "response_type": "ack",
+    "workertransactionstatus": 1,
+    "sagTransresponsecode": "CREATED",
+    "sagTransresponse_description": "Transaction created",
+    "sagTranserrorcode": null,
+    "sagTranserror_description": null,
+    "callback_data": "{\n  \"isInfo\": {\n    \"senderMessageId\": \"f14faf10-ef79-4ce9-b7ad-d9fd3cf27845\",\n    \"serviceId\": \"FACS-SALARYDAY-TRANSACTION-01\",\n    \"responseId\": \"d42d4c8f-55c4-4f06-859d-e150c1036822\",\n    \"isCorrelationId\": \"0a3754d5-8478-4d1b-bf15-a576b1eb9d77\"\n  },\n  \"responseHeader\": {\n    \"totalCount\": 1,\n    \"responseTimestamp\": \"2026-02-10 12:47:03.311\",\n    \"clientIntegrationId\": \"HYT0002\",\n    \"clientProfile\": \"FACHYTQ1\",\n    \"responseType\": \"LOAD\",\n    \"responseCode\": \"PROCESSED\",\n    \"nativeMsgId\": \"f2fc35f8-b1e0-4ae9-b26a-09c0a66b6926\"\n  },\n  \"responseDetail\": {\n    \"transactions\": [\n      {\n        \"transactionId\": \"4403c996-26ff-4185-a4ef-d19da98bbdf8\",\n        \"serviceType\": \"EFTPAYMENT\",\n        \"transactionAmount\": \"300\",\n        \"effectiveDate\": \"2026-02-10\",\n        \"actionDate\": \"2026-02-10\",\n        \"nativeTransactionId\": \"P926 -EF-000000512-00000100\",\n        \"transactionResponse\": {\n          \"responseType\": \"CREATED\",\n          \"responseDescription\": \"Transaction created\"\n        },\n        \"transactionError\": {\n          \"errorCode\": \"\",\n          \"errorDescription\": \"\"\n        }\n      }\n    ]\n  }\n}"
+  }
+]
+DB Poll successful SAG (attempt 1): [
+  {
+    "workflow_execution_id": "b337deed-e685-4500-a0b0-1f478f132d30",
+    "transaction_id": "234f77c5-656b-439e-9dbb-5bd943d4a550",
+    "client_transaction_id": "cc9ef61e-566e-4be7-a699-4cd0aca2dfbf",
+    "transaction_item_id": "77ea77ec-a3c4-4ca1-830d-d7d6f408bc5b",
+    "child_workflow_execution_id": "efc2695c-25ed-3571-96ef-ff61a52b9e85",
+    "trxBatchStatus": "In Progress",
+    "trxStatus": "In progress",
+    "trxItemDetailStatus": "In progress",
+    "service_name": "SALARY_EFT_PAYMENTS",
+    "transaction_item_detail_id": "41217eac-8f6d-4be6-972d-cb26df0ca426",
+    "transaction_item_detail_run_status_name": "In progress",
+    "response_manager_code": null,
+    "response_manager_exception_type": null,
+    "response_manager_message": null,
+    "response_data": null,
+    "response_reference": "4250f912-8726-4fc4-9c72-ed1e1b84a978",
+    "sagrequestpayload": "{\n  \"transactionId\": \"4403c996-26ff-4185-a4ef-d19da98bbdf8\",\n  \"beneficiaryAccountNumber\": \"62006677069\",\n  \"branchCode\": \"250655\",\n  \"accountType\": \"2\",\n  \"serviceType\": \"EFTPAYMENT\",\n  \"transactionType\": \"P926\",\n  \"documentType\": \"EF\",\n  \"customerName\": \"john doe\",\n  \"napsBeneficiaryCode\": \"\",\n  \"globalRecipient\": \"\",\n  \"transactionAmount\": \"300\",\n  \"actionDate\": \"2026-02-10\",\n  \"reference1\": \"SREF000-23042025\",\n  \"reference2\": \"CREF000-23042025\",\n  \"reference3\": \"\",\n  \"bicCode\": \"\",\n  \"processingOption1\": \"I\",\n  \"processingOption2\": \"S\",\n  \"mandateReference\": \"\",\n  \"collectionReoccurence\": \"OOFF\",\n  \"contractReference\": \"Thato Auto\",\n  \"emailAddress\": \"Hyphen@RMB.com\",\n  \"cellphoneNumber\": \"+27721234567\"\n}",
+    "senderID": "23edaff2-c596-4052-bef2-f2164284849a",
+    "transactionIDSAGReqPayload": "4403c996-26ff-4185-a4ef-d19da98bbdf8",
+    "response_payload_data": "{\n  \"response\": {\n    \"isInfo\": {\n      \"senderMessageId\": \"f14faf10-ef79-4ce9-b7ad-d9fd3cf27845\",\n      \"serviceId\": \"FACS-SALARYDAY-TRANSACTION-01\",\n      \"responseId\": \"4250f912-8726-4fc4-9c72-ed1e1b84a978\",\n      \"isCorrelationId\": \"0a3754d5-8478-4d1b-bf15-a576b1eb9d77\"\n    },\n    \"responseHeader\": {\n      \"responseTimestamp\": \"2026-02-10 12:47:00.265\",\n      \"responseType\": \"ack\",\n      \"responseCode\": \"accepted\"\n    }\n  }\n}",
+    "response_type": "ack",
+    "workertransactionstatus": 1,
+    "sagTransresponsecode": "CREATED",
+    "sagTransresponse_description": "Transaction created",
+    "sagTranserrorcode": null,
+    "sagTranserror_description": null,
+    "callback_data": "{\n  \"isInfo\": {\n    \"senderMessageId\": \"f14faf10-ef79-4ce9-b7ad-d9fd3cf27845\",\n    \"serviceId\": \"FACS-SALARYDAY-TRANSACTION-01\",\n    \"responseId\": \"d42d4c8f-55c4-4f06-859d-e150c1036822\",\n    \"isCorrelationId\": \"0a3754d5-8478-4d1b-bf15-a576b1eb9d77\"\n  },\n  \"responseHeader\": {\n    \"totalCount\": 1,\n    \"responseTimestamp\": \"2026-02-10 12:47:03.311\",\n    \"clientIntegrationId\": \"HYT0002\",\n    \"clientProfile\": \"FACHYTQ1\",\n    \"responseType\": \"LOAD\",\n    \"responseCode\": \"PROCESSED\",\n    \"nativeMsgId\": \"f2fc35f8-b1e0-4ae9-b26a-09c0a66b6926\"\n  },\n  \"responseDetail\": {\n    \"transactions\": [\n      {\n        \"transactionId\": \"4403c996-26ff-4185-a4ef-d19da98bbdf8\",\n        \"serviceType\": \"EFTPAYMENT\",\n        \"transactionAmount\": \"300\",\n        \"effectiveDate\": \"2026-02-10\",\n        \"actionDate\": \"2026-02-10\",\n        \"nativeTransactionId\": \"P926 -EF-000000512-00000100\",\n        \"transactionResponse\": {\n          \"responseType\": \"CREATED\",\n          \"responseDescription\": \"Transaction created\"\n        },\n        \"transactionError\": {\n          \"errorCode\": \"\",\n          \"errorDescription\": \"\"\n        }\n      }\n    ]\n  }\n}"
+  }
+]
+Callback_data extracted fields: {
+  cbTransactionId: '4403c996-26ff-4185-a4ef-d19da98bbdf8',
+  cbNativeTransactionId: 'P926 -EF-000000512-00000100',
+  cbSenderMessageId: 'f14faf10-ef79-4ce9-b7ad-d9fd3cf27845'
+}
+Waiting for DB record... (6/5)
+DB Result validation (attempt 7): [
+  {
+    "workflow_execution_id": "b337deed-e685-4500-a0b0-1f478f132d30",
+    "transaction_id": "234f77c5-656b-439e-9dbb-5bd943d4a550",
+    "client_transaction_id": "cc9ef61e-566e-4be7-a699-4cd0aca2dfbf",
+    "transaction_item_id": "77ea77ec-a3c4-4ca1-830d-d7d6f408bc5b",
+    "child_workflow_execution_id": "efc2695c-25ed-3571-96ef-ff61a52b9e85",
+    "trxBatchStatus": "In Progress",
+    "trxStatus": "In progress",
+    "trxItemDetailStatus": "In progress",
+    "service_name": "SALARY_EFT_PAYMENTS",
+    "transaction_item_detail_id": "41217eac-8f6d-4be6-972d-cb26df0ca426",
+    "transaction_item_detail_run_status_name": "In progress",
+    "response_manager_code": null,
+    "response_manager_exception_type": null,
+    "response_manager_message": null,
+    "response_data": null,
+    "response_reference": "4250f912-8726-4fc4-9c72-ed1e1b84a978",
+    "sagrequestpayload": "{\n  \"transactionId\": \"4403c996-26ff-4185-a4ef-d19da98bbdf8\",\n  \"beneficiaryAccountNumber\": \"62006677069\",\n  \"branchCode\": \"250655\",\n  \"accountType\": \"2\",\n  \"serviceType\": \"EFTPAYMENT\",\n  \"transactionType\": \"P926\",\n  \"documentType\": \"EF\",\n  \"customerName\": \"john doe\",\n  \"napsBeneficiaryCode\": \"\",\n  \"globalRecipient\": \"\",\n  \"transactionAmount\": \"300\",\n  \"actionDate\": \"2026-02-10\",\n  \"reference1\": \"SREF000-23042025\",\n  \"reference2\": \"CREF000-23042025\",\n  \"reference3\": \"\",\n  \"bicCode\": \"\",\n  \"processingOption1\": \"I\",\n  \"processingOption2\": \"S\",\n  \"mandateReference\": \"\",\n  \"collectionReoccurence\": \"OOFF\",\n  \"contractReference\": \"Thato Auto\",\n  \"emailAddress\": \"Hyphen@RMB.com\",\n  \"cellphoneNumber\": \"+27721234567\"\n}",
+    "senderID": "23edaff2-c596-4052-bef2-f2164284849a",
+    "transactionIDSAGReqPayload": "4403c996-26ff-4185-a4ef-d19da98bbdf8",
+    "response_payload_data": "{\n  \"response\": {\n    \"isInfo\": {\n      \"senderMessageId\": \"f14faf10-ef79-4ce9-b7ad-d9fd3cf27845\",\n      \"serviceId\": \"FACS-SALARYDAY-TRANSACTION-01\",\n      \"responseId\": \"4250f912-8726-4fc4-9c72-ed1e1b84a978\",\n      \"isCorrelationId\": \"0a3754d5-8478-4d1b-bf15-a576b1eb9d77\"\n    },\n    \"responseHeader\": {\n      \"responseTimestamp\": \"2026-02-10 12:47:00.265\",\n      \"responseType\": \"ack\",\n      \"responseCode\": \"accepted\"\n    }\n  }\n}",
+    "response_type": "ack",
+    "workertransactionstatus": 1,
+    "sagTransresponsecode": "CREATED",
+    "sagTransresponse_description": "Transaction created",
+    "sagTranserrorcode": null,
+    "sagTranserror_description": null,
+    "callback_data": "{\n  \"isInfo\": {\n    \"senderMessageId\": \"f14faf10-ef79-4ce9-b7ad-d9fd3cf27845\",\n    \"serviceId\": \"FACS-SALARYDAY-TRANSACTION-01\",\n    \"responseId\": \"d42d4c8f-55c4-4f06-859d-e150c1036822\",\n    \"isCorrelationId\": \"0a3754d5-8478-4d1b-bf15-a576b1eb9d77\"\n  },\n  \"responseHeader\": {\n    \"totalCount\": 1,\n    \"responseTimestamp\": \"2026-02-10 12:47:03.311\",\n    \"clientIntegrationId\": \"HYT0002\",\n    \"clientProfile\": \"FACHYTQ1\",\n    \"responseType\": \"LOAD\",\n    \"responseCode\": \"PROCESSED\",\n    \"nativeMsgId\": \"f2fc35f8-b1e0-4ae9-b26a-09c0a66b6926\"\n  },\n  \"responseDetail\": {\n    \"transactions\": [\n      {\n        \"transactionId\": \"4403c996-26ff-4185-a4ef-d19da98bbdf8\",\n        \"serviceType\": \"EFTPAYMENT\",\n        \"transactionAmount\": \"300\",\n        \"effectiveDate\": \"2026-02-10\",\n        \"actionDate\": \"2026-02-10\",\n        \"nativeTransactionId\": \"P926 -EF-000000512-00000100\",\n        \"transactionResponse\": {\n          \"responseType\": \"CREATED\",\n          \"responseDescription\": \"Transaction created\"\n        },\n        \"transactionError\": {\n          \"errorCode\": \"\",\n          \"errorDescription\": \"\"\n        }\n      }\n    ]\n  }\n}"
+  }
+]
+DB Poll successful SAG (attempt 1): [
+  {
+    "workflow_execution_id": "b337deed-e685-4500-a0b0-1f478f132d30",
+    "transaction_id": "234f77c5-656b-439e-9dbb-5bd943d4a550",
+    "client_transaction_id": "cc9ef61e-566e-4be7-a699-4cd0aca2dfbf",
+    "transaction_item_id": "77ea77ec-a3c4-4ca1-830d-d7d6f408bc5b",
+    "child_workflow_execution_id": "efc2695c-25ed-3571-96ef-ff61a52b9e85",
+    "trxBatchStatus": "In Progress",
+    "trxStatus": "In progress",
+    "trxItemDetailStatus": "In progress",
+    "service_name": "SALARY_EFT_PAYMENTS",
+    "transaction_item_detail_id": "41217eac-8f6d-4be6-972d-cb26df0ca426",
+    "transaction_item_detail_run_status_name": "In progress",
+    "response_manager_code": null,
+    "response_manager_exception_type": null,
+    "response_manager_message": null,
+    "response_data": null,
+    "response_reference": "4250f912-8726-4fc4-9c72-ed1e1b84a978",
+    "sagrequestpayload": "{\n  \"transactionId\": \"4403c996-26ff-4185-a4ef-d19da98bbdf8\",\n  \"beneficiaryAccountNumber\": \"62006677069\",\n  \"branchCode\": \"250655\",\n  \"accountType\": \"2\",\n  \"serviceType\": \"EFTPAYMENT\",\n  \"transactionType\": \"P926\",\n  \"documentType\": \"EF\",\n  \"customerName\": \"john doe\",\n  \"napsBeneficiaryCode\": \"\",\n  \"globalRecipient\": \"\",\n  \"transactionAmount\": \"300\",\n  \"actionDate\": \"2026-02-10\",\n  \"reference1\": \"SREF000-23042025\",\n  \"reference2\": \"CREF000-23042025\",\n  \"reference3\": \"\",\n  \"bicCode\": \"\",\n  \"processingOption1\": \"I\",\n  \"processingOption2\": \"S\",\n  \"mandateReference\": \"\",\n  \"collectionReoccurence\": \"OOFF\",\n  \"contractReference\": \"Thato Auto\",\n  \"emailAddress\": \"Hyphen@RMB.com\",\n  \"cellphoneNumber\": \"+27721234567\"\n}",
+    "senderID": "23edaff2-c596-4052-bef2-f2164284849a",
+    "transactionIDSAGReqPayload": "4403c996-26ff-4185-a4ef-d19da98bbdf8",
+    "response_payload_data": "{\n  \"response\": {\n    \"isInfo\": {\n      \"senderMessageId\": \"f14faf10-ef79-4ce9-b7ad-d9fd3cf27845\",\n      \"serviceId\": \"FACS-SALARYDAY-TRANSACTION-01\",\n      \"responseId\": \"4250f912-8726-4fc4-9c72-ed1e1b84a978\",\n      \"isCorrelationId\": \"0a3754d5-8478-4d1b-bf15-a576b1eb9d77\"\n    },\n    \"responseHeader\": {\n      \"responseTimestamp\": \"2026-02-10 12:47:00.265\",\n      \"responseType\": \"ack\",\n      \"responseCode\": \"accepted\"\n    }\n  }\n}",
+    "response_type": "ack",
+    "workertransactionstatus": 1,
+    "sagTransresponsecode": "CREATED",
+    "sagTransresponse_description": "Transaction created",
+    "sagTranserrorcode": null,
+    "sagTranserror_description": null,
+    "callback_data": "{\n  \"isInfo\": {\n    \"senderMessageId\": \"f14faf10-ef79-4ce9-b7ad-d9fd3cf27845\",\n    \"serviceId\": \"FACS-SALARYDAY-TRANSACTION-01\",\n    \"responseId\": \"d42d4c8f-55c4-4f06-859d-e150c1036822\",\n    \"isCorrelationId\": \"0a3754d5-8478-4d1b-bf15-a576b1eb9d77\"\n  },\n  \"responseHeader\": {\n    \"totalCount\": 1,\n    \"responseTimestamp\": \"2026-02-10 12:47:03.311\",\n    \"clientIntegrationId\": \"HYT0002\",\n    \"clientProfile\": \"FACHYTQ1\",\n    \"responseType\": \"LOAD\",\n    \"responseCode\": \"PROCESSED\",\n    \"nativeMsgId\": \"f2fc35f8-b1e0-4ae9-b26a-09c0a66b6926\"\n  },\n  \"responseDetail\": {\n    \"transactions\": [\n      {\n        \"transactionId\": \"4403c996-26ff-4185-a4ef-d19da98bbdf8\",\n        \"serviceType\": \"EFTPAYMENT\",\n        \"transactionAmount\": \"300\",\n        \"effectiveDate\": \"2026-02-10\",\n        \"actionDate\": \"2026-02-10\",\n        \"nativeTransactionId\": \"P926 -EF-000000512-00000100\",\n        \"transactionResponse\": {\n          \"responseType\": \"CREATED\",\n          \"responseDescription\": \"Transaction created\"\n        },\n        \"transactionError\": {\n          \"errorCode\": \"\",\n          \"errorDescription\": \"\"\n        }\n      }\n    ]\n  }\n}"
+  }
+]
+Callback_data extracted fields: {
+  cbTransactionId: '4403c996-26ff-4185-a4ef-d19da98bbdf8',
+  cbNativeTransactionId: 'P926 -EF-000000512-00000100',
+  cbSenderMessageId: 'f14faf10-ef79-4ce9-b7ad-d9fd3cf27845'
+}
+Waiting for DB record... (7/5)
+DB Result validation (attempt 8): [
+  {
+    "workflow_execution_id": "b337deed-e685-4500-a0b0-1f478f132d30",
+    "transaction_id": "234f77c5-656b-439e-9dbb-5bd943d4a550",
+    "client_transaction_id": "cc9ef61e-566e-4be7-a699-4cd0aca2dfbf",
+    "transaction_item_id": "77ea77ec-a3c4-4ca1-830d-d7d6f408bc5b",
+    "child_workflow_execution_id": "efc2695c-25ed-3571-96ef-ff61a52b9e85",
+    "trxBatchStatus": "In Progress",
+    "trxStatus": "In progress",
+    "trxItemDetailStatus": "In progress",
+    "service_name": "SALARY_EFT_PAYMENTS",
+    "transaction_item_detail_id": "41217eac-8f6d-4be6-972d-cb26df0ca426",
+    "transaction_item_detail_run_status_name": "In progress",
+    "response_manager_code": null,
+    "response_manager_exception_type": null,
+    "response_manager_message": null,
+    "response_data": null,
+    "response_reference": "4250f912-8726-4fc4-9c72-ed1e1b84a978",
+    "sagrequestpayload": "{\n  \"transactionId\": \"4403c996-26ff-4185-a4ef-d19da98bbdf8\",\n  \"beneficiaryAccountNumber\": \"62006677069\",\n  \"branchCode\": \"250655\",\n  \"accountType\": \"2\",\n  \"serviceType\": \"EFTPAYMENT\",\n  \"transactionType\": \"P926\",\n  \"documentType\": \"EF\",\n  \"customerName\": \"john doe\",\n  \"napsBeneficiaryCode\": \"\",\n  \"globalRecipient\": \"\",\n  \"transactionAmount\": \"300\",\n  \"actionDate\": \"2026-02-10\",\n  \"reference1\": \"SREF000-23042025\",\n  \"reference2\": \"CREF000-23042025\",\n  \"reference3\": \"\",\n  \"bicCode\": \"\",\n  \"processingOption1\": \"I\",\n  \"processingOption2\": \"S\",\n  \"mandateReference\": \"\",\n  \"collectionReoccurence\": \"OOFF\",\n  \"contractReference\": \"Thato Auto\",\n  \"emailAddress\": \"Hyphen@RMB.com\",\n  \"cellphoneNumber\": \"+27721234567\"\n}",
+    "senderID": "23edaff2-c596-4052-bef2-f2164284849a",
+    "transactionIDSAGReqPayload": "4403c996-26ff-4185-a4ef-d19da98bbdf8",
+    "response_payload_data": "{\n  \"response\": {\n    \"isInfo\": {\n      \"senderMessageId\": \"f14faf10-ef79-4ce9-b7ad-d9fd3cf27845\",\n      \"serviceId\": \"FACS-SALARYDAY-TRANSACTION-01\",\n      \"responseId\": \"4250f912-8726-4fc4-9c72-ed1e1b84a978\",\n      \"isCorrelationId\": \"0a3754d5-8478-4d1b-bf15-a576b1eb9d77\"\n    },\n    \"responseHeader\": {\n      \"responseTimestamp\": \"2026-02-10 12:47:00.265\",\n      \"responseType\": \"ack\",\n      \"responseCode\": \"accepted\"\n    }\n  }\n}",
+    "response_type": "ack",
+    "workertransactionstatus": 1,
+    "sagTransresponsecode": "CREATED",
+    "sagTransresponse_description": "Transaction created",
+    "sagTranserrorcode": null,
+    "sagTranserror_description": null,
+    "callback_data": "{\n  \"isInfo\": {\n    \"senderMessageId\": \"f14faf10-ef79-4ce9-b7ad-d9fd3cf27845\",\n    \"serviceId\": \"FACS-SALARYDAY-TRANSACTION-01\",\n    \"responseId\": \"d42d4c8f-55c4-4f06-859d-e150c1036822\",\n    \"isCorrelationId\": \"0a3754d5-8478-4d1b-bf15-a576b1eb9d77\"\n  },\n  \"responseHeader\": {\n    \"totalCount\": 1,\n    \"responseTimestamp\": \"2026-02-10 12:47:03.311\",\n    \"clientIntegrationId\": \"HYT0002\",\n    \"clientProfile\": \"FACHYTQ1\",\n    \"responseType\": \"LOAD\",\n    \"responseCode\": \"PROCESSED\",\n    \"nativeMsgId\": \"f2fc35f8-b1e0-4ae9-b26a-09c0a66b6926\"\n  },\n  \"responseDetail\": {\n    \"transactions\": [\n      {\n        \"transactionId\": \"4403c996-26ff-4185-a4ef-d19da98bbdf8\",\n        \"serviceType\": \"EFTPAYMENT\",\n        \"transactionAmount\": \"300\",\n        \"effectiveDate\": \"2026-02-10\",\n        \"actionDate\": \"2026-02-10\",\n        \"nativeTransactionId\": \"P926 -EF-000000512-00000100\",\n        \"transactionResponse\": {\n          \"responseType\": \"CREATED\",\n          \"responseDescription\": \"Transaction created\"\n        },\n        \"transactionError\": {\n          \"errorCode\": \"\",\n          \"errorDescription\": \"\"\n        }\n      }\n    ]\n  }\n}"
+  }
+]
+DB Poll successful SAG (attempt 1): [
+  {
+    "workflow_execution_id": "b337deed-e685-4500-a0b0-1f478f132d30",
+    "transaction_id": "234f77c5-656b-439e-9dbb-5bd943d4a550",
+    "client_transaction_id": "cc9ef61e-566e-4be7-a699-4cd0aca2dfbf",
+    "transaction_item_id": "77ea77ec-a3c4-4ca1-830d-d7d6f408bc5b",
+    "child_workflow_execution_id": "efc2695c-25ed-3571-96ef-ff61a52b9e85",
+    "trxBatchStatus": "In Progress",
+    "trxStatus": "In progress",
+    "trxItemDetailStatus": "In progress",
+    "service_name": "SALARY_EFT_PAYMENTS",
+    "transaction_item_detail_id": "41217eac-8f6d-4be6-972d-cb26df0ca426",
+    "transaction_item_detail_run_status_name": "In progress",
+    "response_manager_code": null,
+    "response_manager_exception_type": null,
+    "response_manager_message": null,
+    "response_data": null,
+    "response_reference": "4250f912-8726-4fc4-9c72-ed1e1b84a978",
+    "sagrequestpayload": "{\n  \"transactionId\": \"4403c996-26ff-4185-a4ef-d19da98bbdf8\",\n  \"beneficiaryAccountNumber\": \"62006677069\",\n  \"branchCode\": \"250655\",\n  \"accountType\": \"2\",\n  \"serviceType\": \"EFTPAYMENT\",\n  \"transactionType\": \"P926\",\n  \"documentType\": \"EF\",\n  \"customerName\": \"john doe\",\n  \"napsBeneficiaryCode\": \"\",\n  \"globalRecipient\": \"\",\n  \"transactionAmount\": \"300\",\n  \"actionDate\": \"2026-02-10\",\n  \"reference1\": \"SREF000-23042025\",\n  \"reference2\": \"CREF000-23042025\",\n  \"reference3\": \"\",\n  \"bicCode\": \"\",\n  \"processingOption1\": \"I\",\n  \"processingOption2\": \"S\",\n  \"mandateReference\": \"\",\n  \"collectionReoccurence\": \"OOFF\",\n  \"contractReference\": \"Thato Auto\",\n  \"emailAddress\": \"Hyphen@RMB.com\",\n  \"cellphoneNumber\": \"+27721234567\"\n}",
+    "senderID": "23edaff2-c596-4052-bef2-f2164284849a",
+    "transactionIDSAGReqPayload": "4403c996-26ff-4185-a4ef-d19da98bbdf8",
+    "response_payload_data": "{\n  \"response\": {\n    \"isInfo\": {\n      \"senderMessageId\": \"f14faf10-ef79-4ce9-b7ad-d9fd3cf27845\",\n      \"serviceId\": \"FACS-SALARYDAY-TRANSACTION-01\",\n      \"responseId\": \"4250f912-8726-4fc4-9c72-ed1e1b84a978\",\n      \"isCorrelationId\": \"0a3754d5-8478-4d1b-bf15-a576b1eb9d77\"\n    },\n    \"responseHeader\": {\n      \"responseTimestamp\": \"2026-02-10 12:47:00.265\",\n      \"responseType\": \"ack\",\n      \"responseCode\": \"accepted\"\n    }\n  }\n}",
+    "response_type": "ack",
+    "workertransactionstatus": 1,
+    "sagTransresponsecode": "CREATED",
+    "sagTransresponse_description": "Transaction created",
+    "sagTranserrorcode": null,
+    "sagTranserror_description": null,
+    "callback_data": "{\n  \"isInfo\": {\n    \"senderMessageId\": \"f14faf10-ef79-4ce9-b7ad-d9fd3cf27845\",\n    \"serviceId\": \"FACS-SALARYDAY-TRANSACTION-01\",\n    \"responseId\": \"d42d4c8f-55c4-4f06-859d-e150c1036822\",\n    \"isCorrelationId\": \"0a3754d5-8478-4d1b-bf15-a576b1eb9d77\"\n  },\n  \"responseHeader\": {\n    \"totalCount\": 1,\n    \"responseTimestamp\": \"2026-02-10 12:47:03.311\",\n    \"clientIntegrationId\": \"HYT0002\",\n    \"clientProfile\": \"FACHYTQ1\",\n    \"responseType\": \"LOAD\",\n    \"responseCode\": \"PROCESSED\",\n    \"nativeMsgId\": \"f2fc35f8-b1e0-4ae9-b26a-09c0a66b6926\"\n  },\n  \"responseDetail\": {\n    \"transactions\": [\n      {\n        \"transactionId\": \"4403c996-26ff-4185-a4ef-d19da98bbdf8\",\n        \"serviceType\": \"EFTPAYMENT\",\n        \"transactionAmount\": \"300\",\n        \"effectiveDate\": \"2026-02-10\",\n        \"actionDate\": \"2026-02-10\",\n        \"nativeTransactionId\": \"P926 -EF-000000512-00000100\",\n        \"transactionResponse\": {\n          \"responseType\": \"CREATED\",\n          \"responseDescription\": \"Transaction created\"\n        },\n        \"transactionError\": {\n          \"errorCode\": \"\",\n          \"errorDescription\": \"\"\n        }\n      }\n    ]\n  }\n}"
+  }
+]
+Callback_data extracted fields: {
+  cbTransactionId: '4403c996-26ff-4185-a4ef-d19da98bbdf8',
+  cbNativeTransactionId: 'P926 -EF-000000512-00000100',
+  cbSenderMessageId: 'f14faf10-ef79-4ce9-b7ad-d9fd3cf27845'
+}
+Waiting for DB record... (8/5)
+DB Result validation (attempt 9): [
+  {
+    "workflow_execution_id": "b337deed-e685-4500-a0b0-1f478f132d30",
+    "transaction_id": "234f77c5-656b-439e-9dbb-5bd943d4a550",
+    "client_transaction_id": "cc9ef61e-566e-4be7-a699-4cd0aca2dfbf",
+    "transaction_item_id": "77ea77ec-a3c4-4ca1-830d-d7d6f408bc5b",
+    "child_workflow_execution_id": "efc2695c-25ed-3571-96ef-ff61a52b9e85",
+    "trxBatchStatus": "In Progress",
+    "trxStatus": "In progress",
+    "trxItemDetailStatus": "In progress",
+    "service_name": "SALARY_EFT_PAYMENTS",
+    "transaction_item_detail_id": "41217eac-8f6d-4be6-972d-cb26df0ca426",
+    "transaction_item_detail_run_status_name": "In progress",
+    "response_manager_code": null,
+    "response_manager_exception_type": null,
+    "response_manager_message": null,
+    "response_data": null,
+    "response_reference": "4250f912-8726-4fc4-9c72-ed1e1b84a978",
+    "sagrequestpayload": "{\n  \"transactionId\": \"4403c996-26ff-4185-a4ef-d19da98bbdf8\",\n  \"beneficiaryAccountNumber\": \"62006677069\",\n  \"branchCode\": \"250655\",\n  \"accountType\": \"2\",\n  \"serviceType\": \"EFTPAYMENT\",\n  \"transactionType\": \"P926\",\n  \"documentType\": \"EF\",\n  \"customerName\": \"john doe\",\n  \"napsBeneficiaryCode\": \"\",\n  \"globalRecipient\": \"\",\n  \"transactionAmount\": \"300\",\n  \"actionDate\": \"2026-02-10\",\n  \"reference1\": \"SREF000-23042025\",\n  \"reference2\": \"CREF000-23042025\",\n  \"reference3\": \"\",\n  \"bicCode\": \"\",\n  \"processingOption1\": \"I\",\n  \"processingOption2\": \"S\",\n  \"mandateReference\": \"\",\n  \"collectionReoccurence\": \"OOFF\",\n  \"contractReference\": \"Thato Auto\",\n  \"emailAddress\": \"Hyphen@RMB.com\",\n  \"cellphoneNumber\": \"+27721234567\"\n}",
+    "senderID": "23edaff2-c596-4052-bef2-f2164284849a",
+    "transactionIDSAGReqPayload": "4403c996-26ff-4185-a4ef-d19da98bbdf8",
+    "response_payload_data": "{\n  \"response\": {\n    \"isInfo\": {\n      \"senderMessageId\": \"f14faf10-ef79-4ce9-b7ad-d9fd3cf27845\",\n      \"serviceId\": \"FACS-SALARYDAY-TRANSACTION-01\",\n      \"responseId\": \"4250f912-8726-4fc4-9c72-ed1e1b84a978\",\n      \"isCorrelationId\": \"0a3754d5-8478-4d1b-bf15-a576b1eb9d77\"\n    },\n    \"responseHeader\": {\n      \"responseTimestamp\": \"2026-02-10 12:47:00.265\",\n      \"responseType\": \"ack\",\n      \"responseCode\": \"accepted\"\n    }\n  }\n}",
+    "response_type": "ack",
+    "workertransactionstatus": 1,
+    "sagTransresponsecode": "CREATED",
+    "sagTransresponse_description": "Transaction created",
+    "sagTranserrorcode": null,
+    "sagTranserror_description": null,
+    "callback_data": "{\n  \"isInfo\": {\n    \"senderMessageId\": \"f14faf10-ef79-4ce9-b7ad-d9fd3cf27845\",\n    \"serviceId\": \"FACS-SALARYDAY-TRANSACTION-01\",\n    \"responseId\": \"d42d4c8f-55c4-4f06-859d-e150c1036822\",\n    \"isCorrelationId\": \"0a3754d5-8478-4d1b-bf15-a576b1eb9d77\"\n  },\n  \"responseHeader\": {\n    \"totalCount\": 1,\n    \"responseTimestamp\": \"2026-02-10 12:47:03.311\",\n    \"clientIntegrationId\": \"HYT0002\",\n    \"clientProfile\": \"FACHYTQ1\",\n    \"responseType\": \"LOAD\",\n    \"responseCode\": \"PROCESSED\",\n    \"nativeMsgId\": \"f2fc35f8-b1e0-4ae9-b26a-09c0a66b6926\"\n  },\n  \"responseDetail\": {\n    \"transactions\": [\n      {\n        \"transactionId\": \"4403c996-26ff-4185-a4ef-d19da98bbdf8\",\n        \"serviceType\": \"EFTPAYMENT\",\n        \"transactionAmount\": \"300\",\n        \"effectiveDate\": \"2026-02-10\",\n        \"actionDate\": \"2026-02-10\",\n        \"nativeTransactionId\": \"P926 -EF-000000512-00000100\",\n        \"transactionResponse\": {\n          \"responseType\": \"CREATED\",\n          \"responseDescription\": \"Transaction created\"\n        },\n        \"transactionError\": {\n          \"errorCode\": \"\",\n          \"errorDescription\": \"\"\n        }\n      }\n    ]\n  }\n}"
+  }
+]
+DB Poll successful SAG (attempt 1): [
+  {
+    "workflow_execution_id": "b337deed-e685-4500-a0b0-1f478f132d30",
+    "transaction_id": "234f77c5-656b-439e-9dbb-5bd943d4a550",
+    "client_transaction_id": "cc9ef61e-566e-4be7-a699-4cd0aca2dfbf",
+    "transaction_item_id": "77ea77ec-a3c4-4ca1-830d-d7d6f408bc5b",
+    "child_workflow_execution_id": "efc2695c-25ed-3571-96ef-ff61a52b9e85",
+    "trxBatchStatus": "In Progress",
+    "trxStatus": "In progress",
+    "trxItemDetailStatus": "In progress",
+    "service_name": "SALARY_EFT_PAYMENTS",
+    "transaction_item_detail_id": "41217eac-8f6d-4be6-972d-cb26df0ca426",
+    "transaction_item_detail_run_status_name": "In progress",
+    "response_manager_code": null,
+    "response_manager_exception_type": null,
+    "response_manager_message": null,
+    "response_data": null,
+    "response_reference": "4250f912-8726-4fc4-9c72-ed1e1b84a978",
+    "sagrequestpayload": "{\n  \"transactionId\": \"4403c996-26ff-4185-a4ef-d19da98bbdf8\",\n  \"beneficiaryAccountNumber\": \"62006677069\",\n  \"branchCode\": \"250655\",\n  \"accountType\": \"2\",\n  \"serviceType\": \"EFTPAYMENT\",\n  \"transactionType\": \"P926\",\n  \"documentType\": \"EF\",\n  \"customerName\": \"john doe\",\n  \"napsBeneficiaryCode\": \"\",\n  \"globalRecipient\": \"\",\n  \"transactionAmount\": \"300\",\n  \"actionDate\": \"2026-02-10\",\n  \"reference1\": \"SREF000-23042025\",\n  \"reference2\": \"CREF000-23042025\",\n  \"reference3\": \"\",\n  \"bicCode\": \"\",\n  \"processingOption1\": \"I\",\n  \"processingOption2\": \"S\",\n  \"mandateReference\": \"\",\n  \"collectionReoccurence\": \"OOFF\",\n  \"contractReference\": \"Thato Auto\",\n  \"emailAddress\": \"Hyphen@RMB.com\",\n  \"cellphoneNumber\": \"+27721234567\"\n}",
+    "senderID": "23edaff2-c596-4052-bef2-f2164284849a",
+    "transactionIDSAGReqPayload": "4403c996-26ff-4185-a4ef-d19da98bbdf8",
+    "response_payload_data": "{\n  \"response\": {\n    \"isInfo\": {\n      \"senderMessageId\": \"f14faf10-ef79-4ce9-b7ad-d9fd3cf27845\",\n      \"serviceId\": \"FACS-SALARYDAY-TRANSACTION-01\",\n      \"responseId\": \"4250f912-8726-4fc4-9c72-ed1e1b84a978\",\n      \"isCorrelationId\": \"0a3754d5-8478-4d1b-bf15-a576b1eb9d77\"\n    },\n    \"responseHeader\": {\n      \"responseTimestamp\": \"2026-02-10 12:47:00.265\",\n      \"responseType\": \"ack\",\n      \"responseCode\": \"accepted\"\n    }\n  }\n}",
+    "response_type": "ack",
+    "workertransactionstatus": 1,
+    "sagTransresponsecode": "CREATED",
+    "sagTransresponse_description": "Transaction created",
+    "sagTranserrorcode": null,
+    "sagTranserror_description": null,
+    "callback_data": "{\n  \"isInfo\": {\n    \"senderMessageId\": \"f14faf10-ef79-4ce9-b7ad-d9fd3cf27845\",\n    \"serviceId\": \"FACS-SALARYDAY-TRANSACTION-01\",\n    \"responseId\": \"d42d4c8f-55c4-4f06-859d-e150c1036822\",\n    \"isCorrelationId\": \"0a3754d5-8478-4d1b-bf15-a576b1eb9d77\"\n  },\n  \"responseHeader\": {\n    \"totalCount\": 1,\n    \"responseTimestamp\": \"2026-02-10 12:47:03.311\",\n    \"clientIntegrationId\": \"HYT0002\",\n    \"clientProfile\": \"FACHYTQ1\",\n    \"responseType\": \"LOAD\",\n    \"responseCode\": \"PROCESSED\",\n    \"nativeMsgId\": \"f2fc35f8-b1e0-4ae9-b26a-09c0a66b6926\"\n  },\n  \"responseDetail\": {\n    \"transactions\": [\n      {\n        \"transactionId\": \"4403c996-26ff-4185-a4ef-d19da98bbdf8\",\n        \"serviceType\": \"EFTPAYMENT\",\n        \"transactionAmount\": \"300\",\n        \"effectiveDate\": \"2026-02-10\",\n        \"actionDate\": \"2026-02-10\",\n        \"nativeTransactionId\": \"P926 -EF-000000512-00000100\",\n        \"transactionResponse\": {\n          \"responseType\": \"CREATED\",\n          \"responseDescription\": \"Transaction created\"\n        },\n        \"transactionError\": {\n          \"errorCode\": \"\",\n          \"errorDescription\": \"\"\n        }\n      }\n    ]\n  }\n}"
+  }
+]
+Callback_data extracted fields: {
+  cbTransactionId: '4403c996-26ff-4185-a4ef-d19da98bbdf8',
+  cbNativeTransactionId: 'P926 -EF-000000512-00000100',
+  cbSenderMessageId: 'f14faf10-ef79-4ce9-b7ad-d9fd3cf27845'
+}
+Waiting for DB record... (9/5)
+DB Result validation (attempt 10): [
+  {
+    "workflow_execution_id": "b337deed-e685-4500-a0b0-1f478f132d30",
+    "transaction_id": "234f77c5-656b-439e-9dbb-5bd943d4a550",
+    "client_transaction_id": "cc9ef61e-566e-4be7-a699-4cd0aca2dfbf",
+    "transaction_item_id": "77ea77ec-a3c4-4ca1-830d-d7d6f408bc5b",
+    "child_workflow_execution_id": "efc2695c-25ed-3571-96ef-ff61a52b9e85",
+    "trxBatchStatus": "In Progress",
+    "trxStatus": "In progress",
+    "trxItemDetailStatus": "In progress",
+    "service_name": "SALARY_EFT_PAYMENTS",
+    "transaction_item_detail_id": "41217eac-8f6d-4be6-972d-cb26df0ca426",
+    "transaction_item_detail_run_status_name": "In progress",
+    "response_manager_code": null,
+    "response_manager_exception_type": null,
+    "response_manager_message": null,
+    "response_data": null,
+    "response_reference": "4250f912-8726-4fc4-9c72-ed1e1b84a978",
+    "sagrequestpayload": "{\n  \"transactionId\": \"4403c996-26ff-4185-a4ef-d19da98bbdf8\",\n  \"beneficiaryAccountNumber\": \"62006677069\",\n  \"branchCode\": \"250655\",\n  \"accountType\": \"2\",\n  \"serviceType\": \"EFTPAYMENT\",\n  \"transactionType\": \"P926\",\n  \"documentType\": \"EF\",\n  \"customerName\": \"john doe\",\n  \"napsBeneficiaryCode\": \"\",\n  \"globalRecipient\": \"\",\n  \"transactionAmount\": \"300\",\n  \"actionDate\": \"2026-02-10\",\n  \"reference1\": \"SREF000-23042025\",\n  \"reference2\": \"CREF000-23042025\",\n  \"reference3\": \"\",\n  \"bicCode\": \"\",\n  \"processingOption1\": \"I\",\n  \"processingOption2\": \"S\",\n  \"mandateReference\": \"\",\n  \"collectionReoccurence\": \"OOFF\",\n  \"contractReference\": \"Thato Auto\",\n  \"emailAddress\": \"Hyphen@RMB.com\",\n  \"cellphoneNumber\": \"+27721234567\"\n}",
+    "senderID": "23edaff2-c596-4052-bef2-f2164284849a",
+    "transactionIDSAGReqPayload": "4403c996-26ff-4185-a4ef-d19da98bbdf8",
+    "response_payload_data": "{\n  \"response\": {\n    \"isInfo\": {\n      \"senderMessageId\": \"f14faf10-ef79-4ce9-b7ad-d9fd3cf27845\",\n      \"serviceId\": \"FACS-SALARYDAY-TRANSACTION-01\",\n      \"responseId\": \"4250f912-8726-4fc4-9c72-ed1e1b84a978\",\n      \"isCorrelationId\": \"0a3754d5-8478-4d1b-bf15-a576b1eb9d77\"\n    },\n    \"responseHeader\": {\n      \"responseTimestamp\": \"2026-02-10 12:47:00.265\",\n      \"responseType\": \"ack\",\n      \"responseCode\": \"accepted\"\n    }\n  }\n}",
+    "response_type": "ack",
+    "workertransactionstatus": 1,
+    "sagTransresponsecode": "CREATED",
+    "sagTransresponse_description": "Transaction created",
+    "sagTranserrorcode": null,
+    "sagTranserror_description": null,
+    "callback_data": "{\n  \"isInfo\": {\n    \"senderMessageId\": \"f14faf10-ef79-4ce9-b7ad-d9fd3cf27845\",\n    \"serviceId\": \"FACS-SALARYDAY-TRANSACTION-01\",\n    \"responseId\": \"d42d4c8f-55c4-4f06-859d-e150c1036822\",\n    \"isCorrelationId\": \"0a3754d5-8478-4d1b-bf15-a576b1eb9d77\"\n  },\n  \"responseHeader\": {\n    \"totalCount\": 1,\n    \"responseTimestamp\": \"2026-02-10 12:47:03.311\",\n    \"clientIntegrationId\": \"HYT0002\",\n    \"clientProfile\": \"FACHYTQ1\",\n    \"responseType\": \"LOAD\",\n    \"responseCode\": \"PROCESSED\",\n    \"nativeMsgId\": \"f2fc35f8-b1e0-4ae9-b26a-09c0a66b6926\"\n  },\n  \"responseDetail\": {\n    \"transactions\": [\n      {\n        \"transactionId\": \"4403c996-26ff-4185-a4ef-d19da98bbdf8\",\n        \"serviceType\": \"EFTPAYMENT\",\n        \"transactionAmount\": \"300\",\n        \"effectiveDate\": \"2026-02-10\",\n        \"actionDate\": \"2026-02-10\",\n        \"nativeTransactionId\": \"P926 -EF-000000512-00000100\",\n        \"transactionResponse\": {\n          \"responseType\": \"CREATED\",\n          \"responseDescription\": \"Transaction created\"\n        },\n        \"transactionError\": {\n          \"errorCode\": \"\",\n          \"errorDescription\": \"\"\n        }\n      }\n    ]\n  }\n}"
+  }
+]
+DB Poll successful SAG (attempt 1): [
+  {
+    "workflow_execution_id": "b337deed-e685-4500-a0b0-1f478f132d30",
+    "transaction_id": "234f77c5-656b-439e-9dbb-5bd943d4a550",
+    "client_transaction_id": "cc9ef61e-566e-4be7-a699-4cd0aca2dfbf",
+    "transaction_item_id": "77ea77ec-a3c4-4ca1-830d-d7d6f408bc5b",
+    "child_workflow_execution_id": "efc2695c-25ed-3571-96ef-ff61a52b9e85",
+    "trxBatchStatus": "In Progress",
+    "trxStatus": "In progress",
+    "trxItemDetailStatus": "In progress",
+    "service_name": "SALARY_EFT_PAYMENTS",
+    "transaction_item_detail_id": "41217eac-8f6d-4be6-972d-cb26df0ca426",
+    "transaction_item_detail_run_status_name": "In progress",
+    "response_manager_code": null,
+    "response_manager_exception_type": null,
+    "response_manager_message": null,
+    "response_data": null,
+    "response_reference": "4250f912-8726-4fc4-9c72-ed1e1b84a978",
+    "sagrequestpayload": "{\n  \"transactionId\": \"4403c996-26ff-4185-a4ef-d19da98bbdf8\",\n  \"beneficiaryAccountNumber\": \"62006677069\",\n  \"branchCode\": \"250655\",\n  \"accountType\": \"2\",\n  \"serviceType\": \"EFTPAYMENT\",\n  \"transactionType\": \"P926\",\n  \"documentType\": \"EF\",\n  \"customerName\": \"john doe\",\n  \"napsBeneficiaryCode\": \"\",\n  \"globalRecipient\": \"\",\n  \"transactionAmount\": \"300\",\n  \"actionDate\": \"2026-02-10\",\n  \"reference1\": \"SREF000-23042025\",\n  \"reference2\": \"CREF000-23042025\",\n  \"reference3\": \"\",\n  \"bicCode\": \"\",\n  \"processingOption1\": \"I\",\n  \"processingOption2\": \"S\",\n  \"mandateReference\": \"\",\n  \"collectionReoccurence\": \"OOFF\",\n  \"contractReference\": \"Thato Auto\",\n  \"emailAddress\": \"Hyphen@RMB.com\",\n  \"cellphoneNumber\": \"+27721234567\"\n}",
+    "senderID": "23edaff2-c596-4052-bef2-f2164284849a",
+    "transactionIDSAGReqPayload": "4403c996-26ff-4185-a4ef-d19da98bbdf8",
+    "response_payload_data": "{\n  \"response\": {\n    \"isInfo\": {\n      \"senderMessageId\": \"f14faf10-ef79-4ce9-b7ad-d9fd3cf27845\",\n      \"serviceId\": \"FACS-SALARYDAY-TRANSACTION-01\",\n      \"responseId\": \"4250f912-8726-4fc4-9c72-ed1e1b84a978\",\n      \"isCorrelationId\": \"0a3754d5-8478-4d1b-bf15-a576b1eb9d77\"\n    },\n    \"responseHeader\": {\n      \"responseTimestamp\": \"2026-02-10 12:47:00.265\",\n      \"responseType\": \"ack\",\n      \"responseCode\": \"accepted\"\n    }\n  }\n}",
+    "response_type": "ack",
+    "workertransactionstatus": 1,
+    "sagTransresponsecode": "CREATED",
+    "sagTransresponse_description": "Transaction created",
+    "sagTranserrorcode": null,
+    "sagTranserror_description": null,
+    "callback_data": "{\n  \"isInfo\": {\n    \"senderMessageId\": \"f14faf10-ef79-4ce9-b7ad-d9fd3cf27845\",\n    \"serviceId\": \"FACS-SALARYDAY-TRANSACTION-01\",\n    \"responseId\": \"d42d4c8f-55c4-4f06-859d-e150c1036822\",\n    \"isCorrelationId\": \"0a3754d5-8478-4d1b-bf15-a576b1eb9d77\"\n  },\n  \"responseHeader\": {\n    \"totalCount\": 1,\n    \"responseTimestamp\": \"2026-02-10 12:47:03.311\",\n    \"clientIntegrationId\": \"HYT0002\",\n    \"clientProfile\": \"FACHYTQ1\",\n    \"responseType\": \"LOAD\",\n    \"responseCode\": \"PROCESSED\",\n    \"nativeMsgId\": \"f2fc35f8-b1e0-4ae9-b26a-09c0a66b6926\"\n  },\n  \"responseDetail\": {\n    \"transactions\": [\n      {\n        \"transactionId\": \"4403c996-26ff-4185-a4ef-d19da98bbdf8\",\n        \"serviceType\": \"EFTPAYMENT\",\n        \"transactionAmount\": \"300\",\n        \"effectiveDate\": \"2026-02-10\",\n        \"actionDate\": \"2026-02-10\",\n        \"nativeTransactionId\": \"P926 -EF-000000512-00000100\",\n        \"transactionResponse\": {\n          \"responseType\": \"CREATED\",\n          \"responseDescription\": \"Transaction created\"\n        },\n        \"transactionError\": {\n          \"errorCode\": \"\",\n          \"errorDescription\": \"\"\n        }\n      }\n    ]\n  }\n}"
+  }
+]
+Callback_data extracted fields: {
+  cbTransactionId: '4403c996-26ff-4185-a4ef-d19da98bbdf8',
+  cbNativeTransactionId: 'P926 -EF-000000512-00000100',
+  cbSenderMessageId: 'f14faf10-ef79-4ce9-b7ad-d9fd3cf27845'
+}
+Waiting for DB record... (10/5)

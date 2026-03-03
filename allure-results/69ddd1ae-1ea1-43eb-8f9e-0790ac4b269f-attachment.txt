@@ -1,0 +1,44 @@
+[INFO] Generating token using password grant...
+[INFO] Token generated successfully.
+2026-03-03T18:28:45
+2026-03-03T18:28:45
+{
+  "workflowID": "c5d1f3b5-508e-4f47-9997-a4912d486466",
+  "clientCorrelationID": "07d3134d-7f70-4c5e-a629-0acc42f24479",
+  "requestDate": "2026-03-03T18:28:45",
+  "totalCount": 1,
+  "transactions": [
+    {
+      "transactionID": "bdf6d378-f7be-43a7-9e5d-d61681de1bc0",
+      "transactionAmount": 300,
+      "actionDate": "2026-03-03",
+      "subjectReference": "SREF000-23042025",
+      "clientReference": "CREF000-23042025",
+      "mandateReference": "00032024091612QRZ2ZDWW",
+      "contractReference": "Thato Auto",
+      "trackingDays": 10,
+      "collectionReoccurance": "OOFF",
+      "subjectDetails": {
+        "accountNumber": "62006677069",
+        "accountType": "02",
+        "branchCode": "250655",
+        "country": "ZAF",
+        "idType": "EntityRegistrationNumber",
+        "idValue": "1951/000009/07",
+        "initials": "SK",
+        "firstName": "john",
+        "lastName": "doe",
+        "phoneNumber": "+27721234567",
+        "emailAddress": "Hyphen@RMB.com",
+        "profileReference": "Thatos"
+      }
+    }
+  ]
+}
+API Validation Response Status: 500
+API Validation Response Body: {
+  "success": false,
+  "message": [
+    "Required request header 'channel' for method parameter type String is not present"
+  ]
+}
